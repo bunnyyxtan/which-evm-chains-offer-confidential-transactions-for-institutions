@@ -1,0 +1,221 @@
+{
+ "primary": "https://mainnet.coti.io/rpc",
+ "transaction": {
+  "blockHash": "0xd423dd7e5ecd2da8ccc99ec84e274c67edcb51ffc2dbda701f26277996bb2454",
+  "blockNumber": "0x977d8b",
+  "from": "0x491dc223bb95323bbf5d10475e098a24af968dc7",
+  "gas": "0x10dcdf",
+  "gasPrice": "0x4a817c807",
+  "maxFeePerGas": "0x4a8641340",
+  "maxPriorityFeePerGas": "0x4a817c800",
+  "hash": "0xc3568ea0ed5c118b67857943b26359cca9c90fb4da178fd744899b0e129b193d",
+  "input": "0x83ae57f400000000000000000000000051fe385ef49ef07d224006b1a01b0c8dd0a95f4e0000000000000000000000000000000000000000000000000000000000000040793673db5c183ea7843dba0e08a6d4937d6477e62cf6cbbed6416e5230341a24f7d44b379f9dca201f7f984828a26cb03cebe09ef8bbd16fb7e2f714428a306800000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000041f9a572508780e84ecfb73790c3ad1c1f9b2fd026bbe7a6e9ca14f991a8c2a76f2c0b9c0b7d09afd15125ca4bd0cdf76a626c6cb41e860194e332444af656afbb0000000000000000000000000000000000000000000000000000000000000000",
+  "nonce": "0xa1",
+  "to": "0x63c9a1d05471fc8d47c83968725dcfdcb5410392",
+  "transactionIndex": "0x0",
+  "value": "0x0",
+  "type": "0x2",
+  "accessList": [],
+  "chainId": "0x282b34",
+  "v": "0x0",
+  "r": "0x9794a08908f75b8c3bd4fd2c897799fd25ed99df4252f1213b5681ac5a36c823",
+  "s": "0x58f747c245493dc403225a2f7a3764a92bc92a5ccfb79f0122b68a69c5774b0c",
+  "yParity": "0x0"
+ },
+ "receipt": {
+  "blockHash": "0xd423dd7e5ecd2da8ccc99ec84e274c67edcb51ffc2dbda701f26277996bb2454",
+  "blockNumber": "0x977d8b",
+  "contractAddress": null,
+  "cumulativeGasUsed": "0xd809d",
+  "effectiveGasPrice": "0x4a817c807",
+  "from": "0x491dc223bb95323bbf5d10475e098a24af968dc7",
+  "gasUsed": "0xd809d",
+  "logs": [
+   {
+    "address": "0x63c9a1d05471fc8d47c83968725dcfdcb5410392",
+    "topics": [
+     "0x51d0ad1c942bf69951ef3f74b4b135c487a07fcefe7c0247e1940b708654c5a3",
+     "0x000000000000000000000000491dc223bb95323bbf5d10475e098a24af968dc7",
+     "0x00000000000000000000000051fe385ef49ef07d224006b1a01b0c8dd0a95f4e"
+    ],
+    "data": "0xb3738a5526c1af10e7e539a3147cad58b146425bd5344b160f3e0cf2ce79e35fd723dfa10cfc1474e08d6a075c582d374b39000962bbd3c248672b6cbdcf0e479630d4be46f175952e2394d7a40c4265846b2455c8911259c6dcbcaa415bdeeffdb157d8557791e09e7cd0ec791dd281d17981ddfa1ccff4393e0eccc3b34131",
+    "blockNumber": "0x977d8b",
+    "transactionHash": "0xc3568ea0ed5c118b67857943b26359cca9c90fb4da178fd744899b0e129b193d",
+    "transactionIndex": "0x0",
+    "blockHash": "0xd423dd7e5ecd2da8ccc99ec84e274c67edcb51ffc2dbda701f26277996bb2454",
+    "logIndex": "0x0",
+    "removed": false
+   }
+  ],
+  "logsBloom": "0x00000000001004000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000002000000000000000100000000000000000000000000000000800000000000040000000000000000000000000000000000000000000000000000000000001000000000000000000000000000020000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000010000000000000000000",
+  "status": "0x1",
+  "to": "0x63c9a1d05471fc8d47c83968725dcfdcb5410392",
+  "transactionHash": "0xc3568ea0ed5c118b67857943b26359cca9c90fb4da178fd744899b0e129b193d",
+  "transactionIndex": "0x0",
+  "type": "0x2"
+ },
+ "second_explorer": {
+  "priority_fee": "17697860000000000",
+  "raw_input": "0x83ae57f400000000000000000000000051fe385ef49ef07d224006b1a01b0c8dd0a95f4e0000000000000000000000000000000000000000000000000000000000000040793673db5c183ea7843dba0e08a6d4937d6477e62cf6cbbed6416e5230341a24f7d44b379f9dca201f7f984828a26cb03cebe09ef8bbd16fb7e2f714428a306800000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000041f9a572508780e84ecfb73790c3ad1c1f9b2fd026bbe7a6e9ca14f991a8c2a76f2c0b9c0b7d09afd15125ca4bd0cdf76a626c6cb41e860194e332444af656afbb0000000000000000000000000000000000000000000000000000000000000000",
+  "is_pending_update": false,
+  "result": "success",
+  "hash": "0xc3568ea0ed5c118b67857943b26359cca9c90fb4da178fd744899b0e129b193d",
+  "max_fee_per_gas": "20005000000",
+  "revert_reason": null,
+  "confirmation_duration": [
+   0,
+   5000.0
+  ],
+  "transaction_burnt_fee": "6194251",
+  "type": 2,
+  "token_transfers_overflow": false,
+  "confirmations": 1138983,
+  "position": 0,
+  "max_priority_fee_per_gas": "20000000000",
+  "transaction_tag": null,
+  "created_contract": null,
+  "value": "0",
+  "from": {
+   "ens_domain_name": null,
+   "hash": "0x491dc223bb95323Bbf5D10475e098a24af968dC7",
+   "implementations": [],
+   "is_contract": false,
+   "is_scam": false,
+   "is_verified": false,
+   "metadata": null,
+   "name": null,
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "gas_used": "884893",
+  "status": "ok",
+  "to": {
+   "ens_domain_name": null,
+   "hash": "0x63C9a1D05471fc8d47C83968725Dcfdcb5410392",
+   "implementations": [],
+   "is_contract": true,
+   "is_scam": false,
+   "is_verified": true,
+   "metadata": null,
+   "name": "PrivateBridgedUSDC",
+   "private_tags": [],
+   "proxy_type": null,
+   "public_tags": [],
+   "reputation": "ok",
+   "watchlist_names": []
+  },
+  "authorization_list": [],
+  "method": "transfer",
+  "fee": {
+   "type": "actual",
+   "value": "17697860006194251"
+  },
+  "gas_limit": "1105119",
+  "gas_price": "20000000007",
+  "decoded_input": {
+   "method_call": "transfer(address to, ((uint256,uint256),bytes) value)",
+   "method_id": "83ae57f4",
+   "parameters": [
+    {
+     "name": "to",
+     "type": "address",
+     "value": "0x51fe385eF49eF07d224006b1A01b0c8dD0a95f4e"
+    },
+    {
+     "name": "value",
+     "type": "((uint256,uint256),bytes)",
+     "value": [
+      [
+       "54826064034830171310323856589418073894466219020325530456889793483149797497380",
+       "112096364308382456623951957768079131136485392373026322914382393425637120028776"
+      ],
+      "0xf9a572508780e84ecfb73790c3ad1c1f9b2fd026bbe7a6e9ca14f991a8c2a76f2c0b9c0b7d09afd15125ca4bd0cdf76a626c6cb41e860194e332444af656afbb00"
+     ]
+    }
+   ]
+  },
+  "fhe_operations_count": 0,
+  "token_transfers": [],
+  "base_fee_per_gas": "7",
+  "timestamp": "2026-10-18T10:46:05.000000Z",
+  "nonce": 161,
+  "historic_exchange_rate": null,
+  "transaction_types": [
+   "contract_call"
+  ],
+  "exchange_rate": null,
+  "block_number": 9928075,
+  "has_error_in_internal_transactions": false
+ },
+ "second_explorer_logs": [
+  {
+   "address": {
+    "ens_domain_name": null,
+    "hash": "0x63C9a1D05471fc8d47C83968725Dcfdcb5410392",
+    "implementations": [],
+    "is_contract": true,
+    "is_scam": false,
+    "is_verified": true,
+    "metadata": null,
+    "name": "PrivateBridgedUSDC",
+    "private_tags": [],
+    "proxy_type": null,
+    "public_tags": [],
+    "reputation": "ok",
+    "watchlist_names": []
+   },
+   "block_hash": "0xd423dd7e5ecd2da8ccc99ec84e274c67edcb51ffc2dbda701f26277996bb2454",
+   "block_number": 9928075,
+   "block_timestamp": "2026-10-18T10:46:05.000000Z",
+   "data": "0xb3738a5526c1af10e7e539a3147cad58b146425bd5344b160f3e0cf2ce79e35fd723dfa10cfc1474e08d6a075c582d374b39000962bbd3c248672b6cbdcf0e479630d4be46f175952e2394d7a40c4265846b2455c8911259c6dcbcaa415bdeeffdb157d8557791e09e7cd0ec791dd281d17981ddfa1ccff4393e0eccc3b34131",
+   "decoded": {
+    "method_call": "Transfer(address indexed from, address indexed to, (uint256,uint256) senderValue, (uint256,uint256) receiverValue)",
+    "method_id": "51d0ad1c",
+    "parameters": [
+     {
+      "indexed": true,
+      "name": "from",
+      "type": "address",
+      "value": "0x491dc223bb95323Bbf5D10475e098a24af968dC7"
+     },
+     {
+      "indexed": true,
+      "name": "to",
+      "type": "address",
+      "value": "0x51fe385eF49eF07d224006b1A01b0c8dD0a95f4e"
+     },
+     {
+      "indexed": false,
+      "name": "senderValue",
+      "type": "(uint256,uint256)",
+      "value": [
+       "81168142045527065520907505731216771985233797098337643352340984642757889483615",
+       "97310645524023711818322332256537574822913845441665687198787700259795858558535"
+      ]
+     },
+     {
+      "indexed": false,
+      "name": "receiverValue",
+      "type": "(uint256,uint256)",
+      "value": [
+       "67933204246685898076511386811517544842200478721369377127851833759274849001199",
+       "114748488906313554136755935422263408899113026832403570790603713567819818025265"
+      ]
+     }
+    ]
+   },
+   "index": 0,
+   "smart_contract": null,
+   "topics": [
+    "0x51d0ad1c942bf69951ef3f74b4b135c487a07fcefe7c0247e1940b708654c5a3",
+    "0x000000000000000000000000491dc223bb95323bbf5d10475e098a24af968dc7",
+    "0x00000000000000000000000051fe385ef49ef07d224006b1a01b0c8dd0a95f4e",
+    null
+   ],
+   "transaction_hash": "0xc3568ea0ed5c118b67857943b26359cca9c90fb4da178fd744899b0e129b193d"
+  }
+ ]
+}

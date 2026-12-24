@@ -1,0 +1,20 @@
+{
+ "run_utc": "2026-12-23T21-15Z",
+ "cut_short": [],
+ "last_block": 11071571,
+ "private_transfers": 178,
+ "function_the_token_was_called_with": {
+  "transferGT(address,uint256)": 64,
+  "transferFromGT(address,address,uint256)": 67,
+  "transfer(address,((uint256,uint256),bytes))": 46,
+  "transfer(address,uint256)": 1
+ },
+ "amount_in_the_open": [
+  {
+   "transaction": "0x9e4ea2e9f86106ae70d862aa857ede2c97b6645103d43c6027b4061b81e0b9db",
+   "function": "transfer(address,uint256)",
+   "amount": 1.991,
+   "called_by_the_payer_and_the_node_agrees": true
+  }
+ ]
+}

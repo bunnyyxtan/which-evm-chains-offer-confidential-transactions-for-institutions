@@ -1,0 +1,427 @@
+{
+ "date": "2026-12-24T06:35:30.402Z",
+ "chain": 506,
+ "node": "zksync-os/v0.24.5",
+ "payment": "0x59c942b0396985fc1a6118b2af5d5f1f3f83ab44735a840145b363659069e9fb",
+ "reads": {
+  "a visitor with no login": {
+   "sees": [],
+   "answers": {
+    "the payment by its number": "refused, Authentication required: send an X-API-Key header or a session token",
+    "its receipt": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the block with all its payments": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the block's receipts": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the token's records": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the payer's token balance": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the receiver's token balance": "refused, Authentication required: send an X-API-Key header or a session token"
+   }
+  },
+  "another bank": {
+   "sees": [],
+   "answers": {
+    "the payment by its number": [],
+    "its receipt": [],
+    "the block with all its payments": [],
+    "the block's receipts": [],
+    "the token's records": [],
+    "the payer's token balance": "refused, Forbidden",
+    "the receiver's token balance": "refused, Forbidden"
+   }
+  },
+  "the receiving bank": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [
+     "payer"
+    ],
+    "its receipt": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block with all its payments": [
+     "payer"
+    ],
+    "the block's receipts": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the token's records": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the payer's token balance": "refused, Forbidden",
+    "the receiver's token balance": [
+     "receiver's balance"
+    ]
+   }
+  },
+  "the paying bank": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "payer's balance"
+   ],
+   "answers": {
+    "the payment by its number": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "its receipt": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block with all its payments": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block's receipts": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the token's records": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the payer's token balance": [
+     "payer's balance"
+    ],
+    "the receiver's token balance": "refused, Forbidden"
+   }
+  },
+  "the administrator": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "payer's balance",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "its receipt": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block with all its payments": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block's receipts": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the token's records": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the payer's token balance": [
+     "payer's balance"
+    ],
+    "the receiver's token balance": [
+     "receiver's balance"
+    ]
+   }
+  },
+  "the operator's own node, without the gate": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "payer's balance",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "its receipt": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block with all its payments": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block's receipts": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the token's records": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the payer's token balance": [
+     "payer's balance"
+    ],
+    "the receiver's token balance": [
+     "receiver's balance"
+    ]
+   }
+  },
+  "a visitor, after the balance rule was opened": {
+   "sees": [],
+   "answers": {
+    "the payment by its number": "refused, Authentication required: send an X-API-Key header or a session token",
+    "its receipt": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the block with all its payments": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the block's receipts": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the token's records": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the payer's token balance": "refused, Authentication required: send an X-API-Key header or a session token",
+    "the receiver's token balance": "refused, Authentication required: send an X-API-Key header or a session token"
+   }
+  },
+  "another bank, after the balance rule was opened": {
+   "sees": [
+    "payer's balance",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [],
+    "its receipt": [],
+    "the block with all its payments": [],
+    "the block's receipts": [],
+    "the token's records": [],
+    "the payer's token balance": [
+     "payer's balance"
+    ],
+    "the receiver's token balance": [
+     "receiver's balance"
+    ]
+   }
+  }
+ },
+ "steps": [
+  {
+   "step": "before the administrator allowed payments",
+   "from": "payer",
+   "to": "receiver",
+   "went through": false,
+   "reason given": "Forbidden"
+  },
+  {
+   "step": "payments allowed",
+   "from": "payer",
+   "to": "receiver",
+   "went through": true,
+   "reason given": null
+  },
+  {
+   "step": "the administrator took the payment rule away",
+   "from": "payer",
+   "to": "receiver",
+   "went through": false,
+   "reason given": "Forbidden"
+  },
+  {
+   "step": "same, the other bank tries",
+   "from": "receiver",
+   "to": "payer",
+   "went through": false,
+   "reason given": "Forbidden"
+  },
+  {
+   "step": "the rule is back",
+   "from": "payer",
+   "to": "receiver",
+   "went through": true,
+   "reason given": null
+  },
+  {
+   "step": "the administrator took one bank's role away",
+   "from": "payer",
+   "to": "receiver",
+   "went through": false,
+   "reason given": "Forbidden"
+  },
+  {
+   "step": "same, the other bank tries",
+   "from": "receiver",
+   "to": "payer",
+   "went through": true,
+   "reason given": null
+  },
+  {
+   "step": "the role is back",
+   "from": "payer",
+   "to": "receiver",
+   "went through": true,
+   "reason given": null
+  }
+ ],
+ "the stopped bank still reads its old payment": [
+  "payer",
+  "receiver",
+  "amount"
+ ],
+ "batch": {
+  "batch_info": {
+   "batch_number": 7,
+   "state_commitment": "0xb425d663776d7153a6a7c729349691c04be01cb9281484f31570c3a3ab8954b6",
+   "number_of_layer1_txs": 0,
+   "priority_operations_hash": "0xc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470",
+   "dependency_roots_rolling_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "l2_to_l1_logs_root_hash": "0x488db9879d3544e06793b1ef5e48420e4876ca8e01f025e0609c8772a89ee184",
+   "commitment": "0xcca26f3ca89f3ef35c46d038dcc18ba1ef631e79da1153dc60f0a4a7496cf0a6",
+   "last_block_timestamp": 0
+  },
+  "block_range": {
+   "start": 9,
+   "end": 9
+  },
+  "execute_sl_block_number": 166
+ },
+ "posted to the Ethereum stand-in": [
+  {
+   "hash": "0x843bef72ecc3a3532ca894a17177391d164ee64b585b71ce2358c9cec969f5d6",
+   "input bytes": 1156,
+   "blobs": [
+    "0x019fde37c2c106a0acc607491519afad38b1c0a32454cf971fdf8869909cd185"
+   ],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0xd75e390c35cad75b7fb5b30db88c014e2459aa334f9224dab90d20a22ee01b4d",
+   "input bytes": 1156,
+   "blobs": [
+    "0x019fde37c2c106a0acc607491519afad38b1c0a32454cf971fdf8869909cd185"
+   ],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0x4408566c7c68d723ac7eeb00943a5ed0659c4f4019ebc2a7bed362fa1ed52909",
+   "input bytes": 1156,
+   "blobs": [
+    "0x010527b04814534648ad8d0d594b4e8b723c88ca2ac0ee40f8723cd6d541dfd2"
+   ],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0xf0c948e0f2baf90eb38aced84cfe4c9fd99160b649dfef2601b1b1077bad1082",
+   "input bytes": 1028,
+   "blobs": [],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0xda384b8a01cfd4532098fae51c6bbbe69504dc4eb94819ef4bb799754d515336",
+   "input bytes": 1028,
+   "blobs": [],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0xa44813e9a42bfe9dba5e1e6d37b58fba750ca0e7797e5883761c80edbcb574e5",
+   "input bytes": 1028,
+   "blobs": [],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0x0c88db76ef3e0a97cd67ed482333cce53fd664dd89cfa001ffff59db3856f16c",
+   "input bytes": 1220,
+   "blobs": [],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0x7093d11a7c6437c45c18c333fbb38e3779c23d2a4316ac0cb64dc3c9626972cb",
+   "input bytes": 996,
+   "blobs": [],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0x9a8cbac8d74a116886474577cc527710dd06ee16a34a361671c76a145564962f",
+   "input bytes": 996,
+   "blobs": [],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0x484264caf0e46bec1ec7117f608fd91116a9c7477e6a6a8be49a27c22f3ac155",
+   "input bytes": 1156,
+   "blobs": [
+    "0x019fde37c2c106a0acc607491519afad38b1c0a32454cf971fdf8869909cd185"
+   ],
+   "holds the batch fingerprint": true,
+   "holds": []
+  },
+  {
+   "hash": "0x71fb14b650ab9158ee16e52da2b30eb5adb95c183e783ec2d1b4beaa75f7ebd6",
+   "input bytes": 1156,
+   "blobs": [
+    "0x019fde37c2c106a0acc607491519afad38b1c0a32454cf971fdf8869909cd185"
+   ],
+   "holds the batch fingerprint": true,
+   "holds": []
+  },
+  {
+   "hash": "0xe37a9ce7fd2c5859e44f1ff16049a666dcbf8ac7ac64b704c890e96db0d0da5d",
+   "input bytes": 1156,
+   "blobs": [
+    "0x019fde37c2c106a0acc607491519afad38b1c0a32454cf971fdf8869909cd185"
+   ],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0xac63f7b6c74afb1e223d4c337113db9cb1b8a566bced572b1dcc26c7925f9c96",
+   "input bytes": 1028,
+   "blobs": [],
+   "holds the batch fingerprint": true,
+   "holds": []
+  },
+  {
+   "hash": "0x2d168da1e0d25dde71ff0748fb1974a672a2d493923546c8b9f9fc73aa3338d3",
+   "input bytes": 1028,
+   "blobs": [],
+   "holds the batch fingerprint": true,
+   "holds": []
+  },
+  {
+   "hash": "0xb5be5fccbf70c0541a13c636f336df6a5dc1341edf6e8b4621f598a0fc8734fc",
+   "input bytes": 1028,
+   "blobs": [],
+   "holds the batch fingerprint": false,
+   "holds": []
+  },
+  {
+   "hash": "0x53c2df4d49384990070edfb659443de85a99e1b9126076517bf1eef9eb5f1706",
+   "input bytes": 996,
+   "blobs": [],
+   "holds the batch fingerprint": true,
+   "holds": []
+  }
+ ]
+}

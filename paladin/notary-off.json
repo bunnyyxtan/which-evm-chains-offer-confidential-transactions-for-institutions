@@ -1,0 +1,16 @@
+{
+ "run_utc": "2026-12-23T14:12:06+00:00",
+ "token": "0x8461924b29734b889f9b87cf1317dcc490ad0229",
+ "seconds with the notary on": 1.0,
+ "seconds waited with the notary off": 30,
+ "result with the notary off": null,
+ "notary still off at the end of the wait": true,
+ "new token records on the shared ledger with the notary off": 0,
+ "bank C's balance lookup with the notary off": "failed: PD012701: Failed to resolve verifier on remote node with lookup notarye09110@node1 algorithm ecdsa:secp256k1: Error",
+ "result after switching the notary back on": {
+  "success": true,
+  "failureMessage": null,
+  "blockNumber": 129
+ },
+ "seconds until that result": 18.3
+}

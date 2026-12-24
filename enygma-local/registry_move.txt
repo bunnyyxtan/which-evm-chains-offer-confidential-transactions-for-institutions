@@ -1,0 +1,115 @@
+code: github.com/raylsnetwork/Enygma at a2f3930b574609e384463b1510ef6755fcc4de03
+run:  2026-12-23T16:44:03Z, go1.26.11, local Hardhat chain
+=== RUN   TestRegistryMove
+    zz_registry_move_test.go:96: 1. Auditor A runs the old registry
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 37 leaves
+    zz_key_change_test.go:196:    payment 1 (to Bob, before the move): 41 tokens, tx 0x65483743af47f89640c2c05ef2119ab15e18a9c02eb58530a83aabc3c03866dd
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 40 leaves
+    zz_key_change_test.go:196:    payment 2 (to Carol, before the move): 42 tokens, tx 0xca88f33485ae9b5901195fc3bac74c1dabf0bea62f64f73b44d580f19afeae5b
+    zz_registry_move_test.go:104: 2. First way. The owner copies Bob to a new registry as he is
+    zz_registry_move_test.go:108:    Bob is in the new registry, approved by nobody yet
+    zz_registry_move_test.go:112:    C asks Rayls' auditor code to approve him: refused, C can't open the copy
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 43 leaves
+    zz_key_change_test.go:196:    payment 3 (to Bob, keys from the plain copy): 43 tokens, tx 0xcb593b11349626e9189a8e18cf988b7eae06b6cfc05fe25296801b3c1cd60b78
+    zz_registry_move_test.go:115: 3. Second way. A opens Bob's copy and encrypts his view key again, to C, before the import
+    zz_registry_move_test.go:122:    Bob is in the new registry, approved by nobody yet
+    zz_registry_move_test.go:125:    C's approval made for another registry: refused, InvalidAttestation
+    zz_registry_move_test.go:130:    the registry says auditor C approved Bob's account
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 46 leaves
+    zz_key_change_test.go:196:    payment 4 (to Bob, keys from the registry with his new copy): 44 tokens, tx 0x4b0bbb2781b086362496c3d613e97f46611207b25e79d9ecd527113e8cf6a4dc
+    zz_registry_move_test.go:133: 4. Third way. Carol registers in a new registry herself, with a new view key
+    zz_registry_move_test.go:139:    the registry says auditor C approved Carol's account
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 49 leaves
+    zz_key_change_test.go:196:    payment 5 (to Carol, keys from her new registration): 45 tokens, tx 0xf1ea5229444e6d0f5b9a16b821430a4e66264e352f4126dfaae55f7d3bd3f980
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 52 leaves
+    zz_key_change_test.go:196:    payment 6 (to Carol, by a payer who still uses the old registry): 46 tokens, tx 0xf4b25de828adca5cf9468a27ed44cec60dd2a7143beca46813aafa57e08f48fa
+    zz_registry_move_test.go:143: 5. Each auditor tries all six payments through every registry
+    zz_registry_move_test.go:145:    A, old registry      1 yes (41), 2 yes (42), 3 yes (43), 4 yes (44), 5 no, 6 yes (46)
+    zz_registry_move_test.go:146:    A, first way         1 yes (41), 2 no, 3 yes (43), 4 yes (44), 5 no, 6 no
+    zz_registry_move_test.go:147:    A, second way        1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:148:    A, third way         1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:149:    C, old registry      1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:150:    C, first way         1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:151:    C, second way        1 yes (41), 2 no, 3 yes (43), 4 yes (44), 5 no, 6 no
+    zz_registry_move_test.go:152:    C, third way         1 no, 2 no, 3 no, 4 no, 5 yes (45), 6 no
+    zz_registry_move_test.go:154: 6. What the new registry refuses
+    zz_registry_move_test.go:155:    Bob is imported a second time: refused, AlreadyRegistered
+    zz_registry_move_test.go:156:    Carol, who isn't the owner, imports herself: refused, NotOwner
+    zz_registry_move_test.go:159:    the owner imports Carol after closing: refused, ImportIsClosed
+--- PASS: TestRegistryMove (12.34s)
+=== RUN   TestRegistryMove
+    zz_registry_move_test.go:96: 1. Auditor A runs the old registry
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 55 leaves
+    zz_key_change_test.go:196:    payment 1 (to Bob, before the move): 41 tokens, tx 0x2b2b79d5053342ca9019c337d373ac94d88d4342b659caf9a6310f4ba80bc232
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 58 leaves
+    zz_key_change_test.go:196:    payment 2 (to Carol, before the move): 42 tokens, tx 0xcde5069e0fdba712071e1175b1dc374f603c621c123236481eb8317afa2bc796
+    zz_registry_move_test.go:104: 2. First way. The owner copies Bob to a new registry as he is
+    zz_registry_move_test.go:108:    Bob is in the new registry, approved by nobody yet
+    zz_registry_move_test.go:112:    C asks Rayls' auditor code to approve him: refused, C can't open the copy
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 61 leaves
+    zz_key_change_test.go:196:    payment 3 (to Bob, keys from the plain copy): 43 tokens, tx 0x239ba1fb4b91a48548c138b7b21eb97ae7742223353b91b7a1e8f2aa865581ee
+    zz_registry_move_test.go:115: 3. Second way. A opens Bob's copy and encrypts his view key again, to C, before the import
+    zz_registry_move_test.go:122:    Bob is in the new registry, approved by nobody yet
+    zz_registry_move_test.go:125:    C's approval made for another registry: refused, InvalidAttestation
+    zz_registry_move_test.go:130:    the registry says auditor C approved Bob's account
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 64 leaves
+    zz_key_change_test.go:196:    payment 4 (to Bob, keys from the registry with his new copy): 44 tokens, tx 0x56c8f8c9288fc218351228c9bf027c1042741fb0a9d34f825a43519c93d0baaa
+    zz_registry_move_test.go:133: 4. Third way. Carol registers in a new registry herself, with a new view key
+    zz_registry_move_test.go:139:    the registry says auditor C approved Carol's account
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 67 leaves
+    zz_key_change_test.go:196:    payment 5 (to Carol, keys from her new registration): 45 tokens, tx 0x4f4a6622c92b16772d2705ec33a9b1253d396de478ff0f53ce020b1722fbdc9c
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 70 leaves
+    zz_key_change_test.go:196:    payment 6 (to Carol, by a payer who still uses the old registry): 46 tokens, tx 0xf9a43a328393141a17f99e5e49ffbdca1ab76cdee34c4b3462c2809007ccb12a
+    zz_registry_move_test.go:143: 5. Each auditor tries all six payments through every registry
+    zz_registry_move_test.go:145:    A, old registry      1 yes (41), 2 yes (42), 3 yes (43), 4 yes (44), 5 no, 6 yes (46)
+    zz_registry_move_test.go:146:    A, first way         1 yes (41), 2 no, 3 yes (43), 4 yes (44), 5 no, 6 no
+    zz_registry_move_test.go:147:    A, second way        1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:148:    A, third way         1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:149:    C, old registry      1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:150:    C, first way         1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:151:    C, second way        1 yes (41), 2 no, 3 yes (43), 4 yes (44), 5 no, 6 no
+    zz_registry_move_test.go:152:    C, third way         1 no, 2 no, 3 no, 4 no, 5 yes (45), 6 no
+    zz_registry_move_test.go:154: 6. What the new registry refuses
+    zz_registry_move_test.go:155:    Bob is imported a second time: refused, AlreadyRegistered
+    zz_registry_move_test.go:156:    Carol, who isn't the owner, imports herself: refused, NotOwner
+    zz_registry_move_test.go:159:    the owner imports Carol after closing: refused, ImportIsClosed
+--- PASS: TestRegistryMove (12.75s)
+=== RUN   TestRegistryMove
+    zz_registry_move_test.go:96: 1. Auditor A runs the old registry
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 73 leaves
+    zz_key_change_test.go:196:    payment 1 (to Bob, before the move): 41 tokens, tx 0x62f4c5777c7c46225f4a12a276d5478ba48f8dc349fc9dee779449785a93a586
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 76 leaves
+    zz_key_change_test.go:196:    payment 2 (to Carol, before the move): 42 tokens, tx 0x101196b519d56072235109efa9f1589a2a51132be14a4cb0b4efa8139fccda2f
+    zz_registry_move_test.go:104: 2. First way. The owner copies Bob to a new registry as he is
+    zz_registry_move_test.go:108:    Bob is in the new registry, approved by nobody yet
+    zz_registry_move_test.go:112:    C asks Rayls' auditor code to approve him: refused, C can't open the copy
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 79 leaves
+    zz_key_change_test.go:196:    payment 3 (to Bob, keys from the plain copy): 43 tokens, tx 0x5b1e7184b2e5f201fe9194b1e54489963fce4ed3bd5851054427b200eb00a7c6
+    zz_registry_move_test.go:115: 3. Second way. A opens Bob's copy and encrypts his view key again, to C, before the import
+    zz_registry_move_test.go:122:    Bob is in the new registry, approved by nobody yet
+    zz_registry_move_test.go:125:    C's approval made for another registry: refused, InvalidAttestation
+    zz_registry_move_test.go:130:    the registry says auditor C approved Bob's account
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 82 leaves
+    zz_key_change_test.go:196:    payment 4 (to Bob, keys from the registry with his new copy): 44 tokens, tx 0xe46cddaae059714805ee7048ab60e349d97078befeaacbc73ef0cbefbe9e96b5
+    zz_registry_move_test.go:133: 4. Third way. Carol registers in a new registry herself, with a new view key
+    zz_registry_move_test.go:139:    the registry says auditor C approved Carol's account
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 85 leaves
+    zz_key_change_test.go:196:    payment 5 (to Carol, keys from her new registration): 45 tokens, tx 0x88d63642b27fb9c32a7fe21ffd93009ff0f8f3c854e99078162a97f850c63e83
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 88 leaves
+    zz_key_change_test.go:196:    payment 6 (to Carol, by a payer who still uses the old registry): 46 tokens, tx 0xdc8416c49e692e9fb983614b0866335da5425ea9ba78541058ec10e9d239594e
+    zz_registry_move_test.go:143: 5. Each auditor tries all six payments through every registry
+    zz_registry_move_test.go:145:    A, old registry      1 yes (41), 2 yes (42), 3 yes (43), 4 yes (44), 5 no, 6 yes (46)
+    zz_registry_move_test.go:146:    A, first way         1 yes (41), 2 no, 3 yes (43), 4 yes (44), 5 no, 6 no
+    zz_registry_move_test.go:147:    A, second way        1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:148:    A, third way         1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:149:    C, old registry      1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:150:    C, first way         1 no, 2 no, 3 no, 4 no, 5 no, 6 no
+    zz_registry_move_test.go:151:    C, second way        1 yes (41), 2 no, 3 yes (43), 4 yes (44), 5 no, 6 no
+    zz_registry_move_test.go:152:    C, third way         1 no, 2 no, 3 no, 4 no, 5 yes (45), 6 no
+    zz_registry_move_test.go:154: 6. What the new registry refuses
+    zz_registry_move_test.go:155:    Bob is imported a second time: refused, AlreadyRegistered
+    zz_registry_move_test.go:156:    Carol, who isn't the owner, imports herself: refused, NotOwner
+    zz_registry_move_test.go:159:    the owner imports Carol after closing: refused, ImportIsClosed
+--- PASS: TestRegistryMove (14.58s)
+PASS
+ok  	enygma_retail_payments/test	39.698s

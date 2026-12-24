@@ -1,0 +1,497 @@
+{
+ "run_utc": "2026-12-23T17-51Z",
+ "cUSDC": [
+  {
+   "server": "ethereum-rpc.publicnode.com",
+   "steps": [
+    [
+     "before, may the new reader open the payment of 30 December 2025?",
+     "no"
+    ],
+    [
+     "before, may the new reader open the payment of 22 December 2026?",
+     "no"
+    ],
+    [
+     "someone who is not the owner adds a reader",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "after that attempt, may the new reader open the payment of 30 December 2025?",
+     "no"
+    ],
+    [
+     "after that attempt, may the new reader open the payment of 22 December 2026?",
+     "no"
+    ],
+    [
+     "the owner adds a reader",
+     "went through"
+    ],
+    [
+     "with the reader added, may the new reader open the payment of 30 December 2025?",
+     "yes"
+    ],
+    [
+     "with the reader added, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "may the new reader open a made-up amount?",
+     "no"
+    ],
+    [
+     "may anyone else open the payment of 30 December 2025?",
+     "no"
+    ],
+    [
+     "the owner removes the reader",
+     "went through"
+    ],
+    [
+     "with the reader removed, may the new reader open the payment of 30 December 2025?",
+     "no"
+    ],
+    [
+     "with the reader removed, may the new reader open the payment of 22 December 2026?",
+     "no"
+    ]
+   ]
+  },
+  {
+   "server": "eth-mainnet.g.alchemy.com",
+   "steps": [
+    [
+     "before, may the new reader open the payment of 30 December 2025?",
+     "no"
+    ],
+    [
+     "before, may the new reader open the payment of 22 December 2026?",
+     "no"
+    ],
+    [
+     "someone who is not the owner adds a reader",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "after that attempt, may the new reader open the payment of 30 December 2025?",
+     "no"
+    ],
+    [
+     "after that attempt, may the new reader open the payment of 22 December 2026?",
+     "no"
+    ],
+    [
+     "the owner adds a reader",
+     "went through"
+    ],
+    [
+     "with the reader added, may the new reader open the payment of 30 December 2025?",
+     "yes"
+    ],
+    [
+     "with the reader added, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "may the new reader open a made-up amount?",
+     "no"
+    ],
+    [
+     "may anyone else open the payment of 30 December 2025?",
+     "no"
+    ],
+    [
+     "the owner removes the reader",
+     "went through"
+    ],
+    [
+     "with the reader removed, may the new reader open the payment of 30 December 2025?",
+     "no"
+    ],
+    [
+     "with the reader removed, may the new reader open the payment of 22 December 2026?",
+     "no"
+    ]
+   ]
+  }
+ ],
+ "fUSDC": [
+  {
+   "server": "arb1.arbitrum.io",
+   "steps": [
+    [
+     "before, may the new reader open the payment of 21 October 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "before, may the new reader open the payment of 22 December 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "someone who is not the owner grants everything",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "after that attempt, may the new reader open the payment of 21 October 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "after that attempt, may the new reader open the payment of 22 December 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "the owner grants the payment of 22 December 2026 only",
+     "went through"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 21 October 2026?",
+     "no"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "may the new reader stretch that grant to everything?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "the owner grants one account only, the sender of that payment",
+     "went through"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 21 October 2026?",
+     "no"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "the owner grants everything for 30 days",
+     "went through"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 21 October 2026?",
+     "yes"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "may the new reader open a made-up amount?",
+     "no"
+    ],
+    [
+     "may anyone else open the payment of 21 October 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "may the new reader give that grant a later end date?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "the owner revokes that grant",
+     "went through"
+    ],
+    [
+     "after that, may the new reader open the payment of 21 October 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "after that, may the new reader open the payment of 22 December 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "under the grant for one payment, may the new reader open the payment of 21 October 2026?",
+     "no"
+    ],
+    [
+     "under the grant for one payment, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "after the 30 days, under the grant for one payment, may the new reader open the payment of 21 October 2026?",
+     "no, PermissionInvalid_Expired"
+    ],
+    [
+     "after the 30 days, under the grant for one payment, may the new reader open the payment of 22 December 2026?",
+     "no, PermissionInvalid_Expired"
+    ],
+    [
+     "after the 30 days, may the new reader give that grant a later end date?",
+     "no, PermissionInvalid_IssuerSignature"
+    ]
+   ]
+  },
+  {
+   "server": "arb-mainnet.g.alchemy.com",
+   "steps": [
+    [
+     "before, may the new reader open the payment of 21 October 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "before, may the new reader open the payment of 22 December 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "someone who is not the owner grants everything",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "after that attempt, may the new reader open the payment of 21 October 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "after that attempt, may the new reader open the payment of 22 December 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "the owner grants the payment of 22 December 2026 only",
+     "went through"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 21 October 2026?",
+     "no"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "may the new reader stretch that grant to everything?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "the owner grants one account only, the sender of that payment",
+     "went through"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 21 October 2026?",
+     "no"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "the owner grants everything for 30 days",
+     "went through"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 21 October 2026?",
+     "yes"
+    ],
+    [
+     "with that grant, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "may the new reader open a made-up amount?",
+     "no"
+    ],
+    [
+     "may anyone else open the payment of 21 October 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "may the new reader give that grant a later end date?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "the owner revokes that grant",
+     "went through"
+    ],
+    [
+     "after that, may the new reader open the payment of 21 October 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "after that, may the new reader open the payment of 22 December 2026?",
+     "no, PermissionInvalid_IssuerSignature"
+    ],
+    [
+     "under the grant for one payment, may the new reader open the payment of 21 October 2026?",
+     "no"
+    ],
+    [
+     "under the grant for one payment, may the new reader open the payment of 22 December 2026?",
+     "yes"
+    ],
+    [
+     "after the 30 days, under the grant for one payment, may the new reader open the payment of 21 October 2026?",
+     "no, PermissionInvalid_Expired"
+    ],
+    [
+     "after the 30 days, under the grant for one payment, may the new reader open the payment of 22 December 2026?",
+     "no, PermissionInvalid_Expired"
+    ],
+    [
+     "after the 30 days, may the new reader give that grant a later end date?",
+     "no, PermissionInvalid_IssuerSignature"
+    ]
+   ]
+  }
+ ],
+ "eUSDC": [
+  {
+   "server": "api.avax.network",
+   "steps": [
+    [
+     "a real payment, on the block before it happened",
+     "went through"
+    ],
+    [
+     "the same payment with the auditor's own key written in again",
+     "went through"
+    ],
+    [
+     "the same payment with another account's key in its place",
+     "refused: InvalidProof"
+    ],
+    [
+     "someone who is not the owner changes the auditor",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "the owner changes the auditor",
+     "went through"
+    ]
+   ]
+  },
+  {
+   "server": "avax-mainnet.g.alchemy.com",
+   "steps": [
+    [
+     "a real payment, on the block before it happened",
+     "went through"
+    ],
+    [
+     "the same payment with the auditor's own key written in again",
+     "went through"
+    ],
+    [
+     "the same payment with another account's key in its place",
+     "refused: InvalidProof"
+    ],
+    [
+     "someone who is not the owner changes the auditor",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "the owner changes the auditor",
+     "went through"
+    ]
+   ]
+  }
+ ],
+ "Enygma Public, testnet": [
+  {
+   "server": "testnet-rpc.rayls.com",
+   "auditor_list_changes": [
+    [
+     "2026-11-10",
+     "AuditorAdded"
+    ],
+    [
+     "2026-11-10",
+     "AuditorAdded"
+    ],
+    [
+     "2026-11-10",
+     "AuditorAdded"
+    ],
+    [
+     "2026-11-10",
+     "AuditorAdded"
+    ],
+    [
+     "2026-11-10",
+     "AuditorAdded"
+    ],
+    [
+     "2026-11-10",
+     "AuditorAdded"
+    ],
+    [
+     "2026-11-10",
+     "AuditorAdded"
+    ],
+    [
+     "2026-11-10",
+     "AuditorKeyGiven"
+    ],
+    [
+     "2026-11-10",
+     "AuditorKeyGiven"
+    ],
+    [
+     "2026-11-10",
+     "AuditorKeyGiven"
+    ],
+    [
+     "2026-11-10",
+     "AuditorKeyGiven"
+    ]
+   ],
+   "reading_key_is_the_one_the_registry_was_created_with": true,
+   "steps": [
+    [
+     "someone else adds an account",
+     "refused: NotAuditor"
+    ],
+    [
+     "the owner adds an account",
+     "refused: NotAuditor"
+    ],
+    [
+     "an auditor adds an account",
+     "went through"
+    ],
+    [
+     "the new account publishes a key of its own",
+     "went through"
+    ],
+    [
+     "is the new account an auditor yet?",
+     "no"
+    ],
+    [
+     "the auditor gives it a copy of the reading key",
+     "went through"
+    ],
+    [
+     "is the new account an auditor now?",
+     "yes"
+    ],
+    [
+     "is the first auditor still one?",
+     "yes"
+    ],
+    [
+     "the first auditor replaces the reading key",
+     "refused: AuditorPublicKeyAlreadySet"
+    ],
+    [
+     "the new auditor replaces the reading key",
+     "refused: AuditorPublicKeyAlreadySet"
+    ],
+    [
+     "the owner replaces the reading key",
+     "refused: NotAuditor"
+    ],
+    [
+     "the owner imports an auditor",
+     "refused: ImportNotOpen"
+    ]
+   ]
+  }
+ ],
+ "eUSDC, private payments that name today's auditor": "53 of 53",
+ "cUSDC, both servers agree": true,
+ "fUSDC, both servers agree": true,
+ "eUSDC, both servers agree": true
+}

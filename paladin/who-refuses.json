@@ -1,0 +1,152 @@
+{
+ "run_utc": "2026-12-23T14:18:56+00:00",
+ "token": "0x37df937879ef657b9b1416f6db5af09f0181b668",
+ "notary mode": "hooks",
+ "rule": "BondTracker and InvestorList from Paladin 1.0.0",
+ "steps": [
+  {
+   "step": "setup, the custodian funds bank A",
+   "from": "custodian",
+   "to": "banka",
+   "amount": 50000,
+   "went through": true,
+   "reason given": null,
+   "answer in time": true,
+   "balances before": {
+    "custodian": 1000000,
+    "banka": 0,
+    "bankb": 0
+   },
+   "balances after": {
+    "custodian": 950000,
+    "banka": 50000,
+    "bankb": 0
+   },
+   "new token records on the shared ledger": 1
+  },
+  {
+   "step": "bank B was never approved",
+   "from": "banka",
+   "to": "bankb",
+   "amount": 1234,
+   "went through": false,
+   "reason given": "Investor is not registered",
+   "answer in time": true,
+   "balances before": {
+    "custodian": 950000,
+    "banka": 50000,
+    "bankb": 0
+   },
+   "balances after": {
+    "custodian": 950000,
+    "banka": 50000,
+    "bankb": 0
+   },
+   "new token records on the shared ledger": 0
+  },
+  {
+   "step": "the custodian approves bank B",
+   "from": "banka",
+   "to": "bankb",
+   "amount": 1234,
+   "went through": true,
+   "reason given": null,
+   "answer in time": true,
+   "balances before": {
+    "custodian": 950000,
+    "banka": 50000,
+    "bankb": 0
+   },
+   "balances after": {
+    "custodian": 950000,
+    "banka": 48766,
+    "bankb": 1234
+   },
+   "new token records on the shared ledger": 1
+  },
+  {
+   "step": "the custodian takes bank B off the list",
+   "from": "banka",
+   "to": "bankb",
+   "amount": 1234,
+   "went through": false,
+   "reason given": "Investor is not registered",
+   "answer in time": true,
+   "balances before": {
+    "custodian": 950000,
+    "banka": 48766,
+    "bankb": 1234
+   },
+   "balances after": {
+    "custodian": 950000,
+    "banka": 48766,
+    "bankb": 1234
+   },
+   "new token records on the shared ledger": 0
+  },
+  {
+   "step": "bank B, still off the list, pays bank A, which is on it",
+   "from": "bankb",
+   "to": "banka",
+   "amount": 34,
+   "went through": true,
+   "reason given": null,
+   "answer in time": true,
+   "balances before": {
+    "custodian": 950000,
+    "banka": 48766,
+    "bankb": 1234
+   },
+   "balances after": {
+    "custodian": 950000,
+    "banka": 48800,
+    "bankb": 1200
+   },
+   "new token records on the shared ledger": 1
+  },
+  {
+   "step": "the custodian approves bank B again",
+   "from": "banka",
+   "to": "bankb",
+   "amount": 1234,
+   "went through": true,
+   "reason given": null,
+   "answer in time": true,
+   "balances before": {
+    "custodian": 950000,
+    "banka": 48800,
+    "bankb": 1200
+   },
+   "balances after": {
+    "custodian": 950000,
+    "banka": 47566,
+    "bankb": 2434
+   },
+   "new token records on the shared ledger": 1
+  },
+  {
+   "step": "after those attempts, bank B pays bank A",
+   "from": "bankb",
+   "to": "banka",
+   "amount": 35,
+   "went through": true,
+   "reason given": null,
+   "answer in time": true,
+   "balances before": {
+    "custodian": 950000,
+    "banka": 47566,
+    "bankb": 2434
+   },
+   "balances after": {
+    "custodian": 950000,
+    "banka": 47601,
+    "bankb": 2399
+   },
+   "new token records on the shared ledger": 1
+  }
+ ],
+ "others try to take bank A off the list": {
+  "bank A": "refused: PD012502: Privacy group '0x8e387ab23d33737ada65d36b7529da1f541bcd4e9ef2293d6deefe59003cf93d' not found",
+  "issuer": "refused: PD012616: Domain reverted transaction on assemble: transaction reverted: Optional[0x118cdaa70000000000000000000000007f001264d3672ac9c87e6d73a732bd33b37d0d2d]"
+ }
+}

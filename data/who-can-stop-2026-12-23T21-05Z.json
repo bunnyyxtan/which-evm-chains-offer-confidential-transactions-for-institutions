@@ -1,0 +1,345 @@
+{
+ "run_utc": "2026-12-23T21-05Z",
+ "cut_short": [],
+ "cUSDC on Ethereum": [
+  {
+   "server": "https://ethereum-rpc.publicnode.com",
+   "steps": [
+    [
+     "private payment",
+     "went through"
+    ],
+    [
+     "someone who is not the owner blocks the sender",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "same payment after that attempt",
+     "went through"
+    ],
+    [
+     "token owner blocks the sender",
+     "went through"
+    ],
+    [
+     "same payment",
+     "refused: WrapperBlockedAddress"
+    ],
+    [
+     "owner unblocks",
+     "went through"
+    ],
+    [
+     "same payment again",
+     "went through"
+    ],
+    [
+     "Circle's USDC blacklister lists the sender on plain USDC",
+     "went through"
+    ],
+    [
+     "same payment, sender listed on USDC",
+     "refused: UnderlyingDenyListedAddress"
+    ],
+    [
+     "Circle removes the sender",
+     "went through"
+    ],
+    [
+     "Circle lists the cUSDC contract itself",
+     "went through"
+    ],
+    [
+     "private payment inside the listed contract",
+     "went through"
+    ],
+    [
+     "Circle removes the contract",
+     "went through"
+    ],
+    [
+     "owner names itself pauser",
+     "went through"
+    ],
+    [
+     "pause",
+     "went through"
+    ],
+    [
+     "same payment while paused",
+     "refused: EnforcedPause"
+    ]
+   ]
+  },
+  {
+   "server": "https://rpc.mevblocker.io",
+   "steps": [
+    [
+     "private payment",
+     "went through"
+    ],
+    [
+     "someone who is not the owner blocks the sender",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "same payment after that attempt",
+     "went through"
+    ],
+    [
+     "token owner blocks the sender",
+     "went through"
+    ],
+    [
+     "same payment",
+     "refused: WrapperBlockedAddress"
+    ],
+    [
+     "owner unblocks",
+     "went through"
+    ],
+    [
+     "same payment again",
+     "went through"
+    ],
+    [
+     "Circle's USDC blacklister lists the sender on plain USDC",
+     "went through"
+    ],
+    [
+     "same payment, sender listed on USDC",
+     "refused: UnderlyingDenyListedAddress"
+    ],
+    [
+     "Circle removes the sender",
+     "went through"
+    ],
+    [
+     "Circle lists the cUSDC contract itself",
+     "went through"
+    ],
+    [
+     "private payment inside the listed contract",
+     "went through"
+    ],
+    [
+     "Circle removes the contract",
+     "went through"
+    ],
+    [
+     "owner names itself pauser",
+     "went through"
+    ],
+    [
+     "pause",
+     "went through"
+    ],
+    [
+     "same payment while paused",
+     "refused: EnforcedPause"
+    ]
+   ]
+  }
+ ],
+ "fUSDC on Arbitrum": [
+  {
+   "server": "https://arb1.arbitrum.io/rpc",
+   "payment": "0x7a65c090c6387d21f2ac1f60d37ee1119cb695691886a1b89dfc03b3df44a33a",
+   "steps": [
+    [
+     "private payment",
+     "went through"
+    ],
+    [
+     "withdrawal",
+     "went through"
+    ],
+    [
+     "someone who is not the owner blocks the payer",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "same payment after that attempt",
+     "went through"
+    ],
+    [
+     "same withdrawal after that attempt",
+     "went through"
+    ],
+    [
+     "token owner blocks the payer",
+     "went through"
+    ],
+    [
+     "same payment",
+     "refused: WrapperBlockedAccount"
+    ],
+    [
+     "same withdrawal",
+     "refused: WrapperBlockedAccount"
+    ],
+    [
+     "owner unblocks the payer",
+     "went through"
+    ],
+    [
+     "same payment again",
+     "went through"
+    ],
+    [
+     "same withdrawal again",
+     "went through"
+    ],
+    [
+     "owner blocks the receiver",
+     "went through"
+    ],
+    [
+     "same payment to the blocked receiver",
+     "refused: WrapperBlockedAccount"
+    ],
+    [
+     "owner unblocks the receiver",
+     "went through"
+    ],
+    [
+     "pause",
+     "went through"
+    ],
+    [
+     "same payment while paused",
+     "refused: EnforcedPause"
+    ],
+    [
+     "same withdrawal while paused",
+     "refused: EnforcedPause"
+    ]
+   ]
+  },
+  {
+   "server": "https://arbitrum.drpc.org",
+   "payment": "0x7a65c090c6387d21f2ac1f60d37ee1119cb695691886a1b89dfc03b3df44a33a",
+   "steps": [
+    [
+     "private payment",
+     "went through"
+    ],
+    [
+     "withdrawal",
+     "went through"
+    ],
+    [
+     "someone who is not the owner blocks the payer",
+     "refused: OwnableUnauthorizedAccount"
+    ],
+    [
+     "same payment after that attempt",
+     "went through"
+    ],
+    [
+     "same withdrawal after that attempt",
+     "went through"
+    ],
+    [
+     "token owner blocks the payer",
+     "went through"
+    ],
+    [
+     "same payment",
+     "refused: WrapperBlockedAccount"
+    ],
+    [
+     "same withdrawal",
+     "refused: WrapperBlockedAccount"
+    ],
+    [
+     "owner unblocks the payer",
+     "went through"
+    ],
+    [
+     "same payment again",
+     "went through"
+    ],
+    [
+     "same withdrawal again",
+     "went through"
+    ],
+    [
+     "owner blocks the receiver",
+     "went through"
+    ],
+    [
+     "same payment to the blocked receiver",
+     "refused: WrapperBlockedAccount"
+    ],
+    [
+     "owner unblocks the receiver",
+     "went through"
+    ],
+    [
+     "pause",
+     "went through"
+    ],
+    [
+     "same payment while paused",
+     "refused: EnforcedPause"
+    ],
+    [
+     "same withdrawal while paused",
+     "refused: EnforcedPause"
+    ]
+   ]
+  }
+ ],
+ "history": {
+  "cUSDC_events_since_creation": {
+   "UserBlocked(address)": 0,
+   "Paused(address)": 0,
+   "ObserverAdded(address)": 0
+  },
+  "cUSDC_listed_by_circle": [
+   [
+    "2026-05-30 01:08:11",
+    "0x6e24a776f7775ada543e52d10ebadf962d91e0b8258eb858c2487754bd199566"
+   ]
+  ],
+  "removed": [
+   [
+    "2026-06-01 18:58:59",
+    "0x138894c10f7fe17fda87c5ff7799085a8cb3261d2c7c2491d6fe75d0abf814d7"
+   ]
+  ],
+  "same_length_before": {
+   "blocks": [
+    25185135,
+    25204802
+   ],
+   "deposits": 3,
+   "cash_out_requests": 5,
+   "cash_outs_paid": 6,
+   "private_payments": 0
+  },
+  "while_listed": {
+   "blocks": [
+    25204804,
+    25224470
+   ],
+   "deposits": 0,
+   "cash_out_requests": 3,
+   "cash_outs_paid": 0,
+   "private_payments": 0
+  },
+  "same_length_after": {
+   "blocks": [
+    25224472,
+    25244139
+   ],
+   "deposits": 5,
+   "cash_out_requests": 6,
+   "cash_outs_paid": 5,
+   "private_payments": 6
+  }
+ },
+ "cUSDC on Ethereum, both servers agree": true,
+ "fUSDC on Arbitrum, both servers agree": true
+}

@@ -1,0 +1,110 @@
+{
+ "run_utc": "2026-12-23T17-01Z",
+ "private_transfers": 11274,
+ "results": {
+  "cUSDC": {
+   "last_block": 26694228,
+   "server": "eth-mainnet.g.alchemy.com",
+   "records": 29642,
+   "fingerprint": "90214b1d0f8a143bd546f36ca3eccc418d978718bbb5984e8002fd1c97aa467b",
+   "contract_holds_usdc": 2107592.04769,
+   "private_transfers_with_both_addresses_readable": 9642,
+   "between_two_different_addresses": 9584,
+   "pairs": 4586,
+   "pairs_that_paid_more_than_once": 1380,
+   "pairs_that_paid_five_times_or_more": 217,
+   "deposits": 5041,
+   "deposits_with_public_amount": 5041,
+   "withdrawals": 3302,
+   "withdrawals_with_public_amount": 3266,
+   "until_30_november": {
+    "between_two_different_addresses": 8337,
+    "exact_amount_follows": 100,
+    "pairs_in_those": 99,
+    "of_those_above_1_dollar": 97,
+    "a_smallest_amount_above_zero_follows": 225,
+    "must_be_zero": 53,
+    "public_amounts_hidden": 738,
+    "real_amount_in_range": 738
+   }
+  },
+  "fUSDC": {
+   "last_block": 536025974,
+   "server": "arb-mainnet.g.alchemy.com",
+   "records": 5149,
+   "fingerprint": "517974acddf94dcb4a6618658ca19ccdd16ba1b8020fa0d88cca8b641926bbc3",
+   "contract_holds_usdc": 12826.73261,
+   "private_transfers_with_both_addresses_readable": 1401,
+   "between_two_different_addresses": 1397,
+   "pairs": 201,
+   "pairs_that_paid_more_than_once": 77,
+   "pairs_that_paid_five_times_or_more": 31,
+   "deposits": 889,
+   "deposits_with_public_amount": 889,
+   "withdrawals": 659,
+   "withdrawals_with_public_amount": 655,
+   "until_30_november": {
+    "between_two_different_addresses": 1007,
+    "exact_amount_follows": 5,
+    "pairs_in_those": 5,
+    "of_those_above_1_dollar": 5,
+    "a_smallest_amount_above_zero_follows": 13,
+    "must_be_zero": 0,
+    "public_amounts_hidden": 104,
+    "real_amount_in_range": 104
+   }
+  },
+  "eUSDC": {
+   "last_block": 103903108,
+   "server": "avax-mainnet.g.alchemy.com",
+   "records": 184,
+   "fingerprint": "1007f9729be76d6f9d09a9ba644327ee8b5f8949e0e2fed9f89cef4637789131",
+   "contract_holds_usdc": 610.701988,
+   "private_transfers_with_both_addresses_readable": 53,
+   "between_two_different_addresses": 49,
+   "pairs": 31,
+   "pairs_that_paid_more_than_once": 6,
+   "pairs_that_paid_five_times_or_more": 2,
+   "deposits": 63,
+   "deposits_with_public_amount": 63,
+   "withdrawals": 68,
+   "withdrawals_with_public_amount": 68,
+   "until_30_november": {
+    "between_two_different_addresses": 47,
+    "exact_amount_follows": 13,
+    "pairs_in_those": 11,
+    "of_those_above_1_dollar": 13,
+    "a_smallest_amount_above_zero_follows": 19,
+    "must_be_zero": 0,
+    "public_amounts_hidden": 13,
+    "real_amount_in_range": 13
+   }
+  },
+  "p.USDC.e": {
+   "last_block": 11071571,
+   "server": "mainnet.coti.io",
+   "records": 217,
+   "fingerprint": "68eeb902ec479fbc4c0dd327372880c09b7eeb655315ade772489ad08a62b08c",
+   "contract_holds_usdc": 46.501404,
+   "private_transfers_with_both_addresses_readable": 178,
+   "between_two_different_addresses": 178,
+   "pairs": 163,
+   "pairs_that_paid_more_than_once": 12,
+   "pairs_that_paid_five_times_or_more": 0,
+   "deposits": 12,
+   "deposits_with_public_amount": 12,
+   "withdrawals": 5,
+   "withdrawals_with_public_amount": 5,
+   "until_30_november": {
+    "between_two_different_addresses": 178,
+    "exact_amount_follows": 0,
+    "pairs_in_those": 0,
+    "of_those_above_1_dollar": 0,
+    "a_smallest_amount_above_zero_follows": 0,
+    "must_be_zero": 0,
+    "public_amounts_hidden": 1,
+    "real_amount_in_range": 1
+   }
+  }
+ }
+}

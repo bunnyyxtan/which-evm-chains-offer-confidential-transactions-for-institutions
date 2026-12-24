@@ -1,0 +1,28 @@
+{
+ "run_utc": "2026-12-23T17-01Z",
+ "payment": "0x7a65c090c6387d21f2ac1f60d37ee1119cb695691886a1b89dfc03b3df44a33a",
+ "public_balance_before_and_after": [
+  {
+   "server": "https://arbitrum-one.public.blastapi.io",
+   "payer": [
+    7984.0001,
+    7984.0
+   ],
+   "receiver": [
+    7984.0,
+    7984.0001
+   ]
+  },
+  {
+   "server": "https://arb-pokt.nodies.app",
+   "payer": [
+    7984.0001,
+    7984.0
+   ],
+   "receiver": [
+    7984.0,
+    7984.0001
+   ]
+  }
+ ]
+}

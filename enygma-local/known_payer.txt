@@ -1,0 +1,69 @@
+code: github.com/raylsnetwork/Enygma at a2f3930b574609e384463b1510ef6755fcc4de03
+run:  2026-12-23T16:44:44Z, go1.26.11, local Hardhat chain
+=== RUN   TestPaymentNamesNobody
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 91 leaves
+    zz_key_change_test.go:196:    payment 1 (account 1 to account 2): 101 tokens, tx 0xee45b3edeaf62a47cf6d14492f16cb1d964a6da3a42484617cec7a58bff3b45a
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 94 leaves
+    zz_key_change_test.go:196:    payment 2 (account 1 to account 3): 102 tokens, tx 0xd7f2bed79b1385cacf6263ff0ba00dda57ffb145e40d10497209e46fb3f4d561
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 97 leaves
+    zz_key_change_test.go:196:    payment 3 (account 1 to account 4): 103 tokens, tx 0xdebd53eb3595c3980c0704aedd54d2207c1d49fb943ac1e00c5476908f64dea7
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 100 leaves
+    zz_key_change_test.go:196:    payment 4 (account 1 to account 5): 104 tokens, tx 0x933fd224c0c7a5c924af195a4955879332c290a1e9cd455c0579c2e901472a82
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 103 leaves
+    zz_key_change_test.go:196:    payment 5 (account 1 to account 6): 105 tokens, tx 0xef4b0ebb6292b103cee674a2307411d3585580d717a7721e532817613eca1962
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 106 leaves
+    zz_key_change_test.go:196:    payment 6 (account 2 to account 1): 106 tokens, tx 0xc7c29f3aa6ae84d04e02dee4850a055126690631e33a28263a9425a74cf2de9c
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 109 leaves
+    zz_key_change_test.go:196:    payment 7 (account 2 to account 3): 107 tokens, tx 0x0763b6254c0821416bf2958c4c8e00146a9cff933b823e59218bbd479afff2e3
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 112 leaves
+    zz_key_change_test.go:196:    payment 8 (account 2 to account 4): 108 tokens, tx 0xa82acebce97da7f1d3e21e44c1def4ed73539bc3a4cb4c59251cd6429b0468f5
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 115 leaves
+    zz_key_change_test.go:196:    payment 9 (account 2 to account 5): 109 tokens, tx 0xb62cba990022bae61d25cef55ea4cce2bdee3c39c611b6332b48b73aa838d849
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 118 leaves
+    zz_key_change_test.go:196:    payment 10 (account 2 to account 6): 110 tokens, tx 0x10473965c1d6df92948eb3b2a385d8e377fe0c89614a4040e6ce1e43bdfabd99
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 121 leaves
+    zz_key_change_test.go:196:    payment 11 (account 3 to account 1): 111 tokens, tx 0xd2a44b1bfc9ba9ccb8121e336c22ee5894db192661cc71daa00707192047a6d5
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 124 leaves
+    zz_key_change_test.go:196:    payment 12 (account 3 to account 2): 112 tokens, tx 0xae733522477ea0e7894694dc74601de226401042ebd8bc66f038e9935573fa13
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 127 leaves
+    zz_key_change_test.go:196:    payment 13 (account 3 to account 4): 113 tokens, tx 0x655d57c9e37ac3160d73198259cc6e87e9b68dabad27a8d58e1693e427d357b1
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 130 leaves
+    zz_key_change_test.go:196:    payment 14 (account 3 to account 5): 114 tokens, tx 0xbcada80cb50985310783a8d3cc9f30005cafbf0ed70500ee7fe59ac8397cd77c
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 133 leaves
+    zz_key_change_test.go:196:    payment 15 (account 3 to account 6): 115 tokens, tx 0xe6b114017626bee001cd77c311a9ab611d688e608b6a531d69922212ab1df138
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 136 leaves
+    zz_key_change_test.go:196:    payment 16 (account 4 to account 1): 116 tokens, tx 0x32d1f5d106aa54d3b22ffce52d2d2bceb0072079a461564767c171b03142d108
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 139 leaves
+    zz_key_change_test.go:196:    payment 17 (account 4 to account 2): 117 tokens, tx 0xbefd6499a5a517395da5258e980ffe96e32bb618ddaf5c7aa448629187335431
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 142 leaves
+    zz_key_change_test.go:196:    payment 18 (account 4 to account 3): 118 tokens, tx 0xc47c7240aae30755c7912a19b6a871d739701003a5da35da0d135dce96791a6a
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 145 leaves
+    zz_key_change_test.go:196:    payment 19 (account 4 to account 5): 119 tokens, tx 0x2d11244171761169129138a7ac6a498dae387c498eedf1197f043385dcad9ae1
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 148 leaves
+    zz_key_change_test.go:196:    payment 20 (account 4 to account 6): 120 tokens, tx 0x40acf0cf4e315b0801bf3e2cb24d564eefc301eb7cc2ba26595236060b15ae47
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 151 leaves
+    zz_key_change_test.go:196:    payment 21 (account 5 to account 1): 121 tokens, tx 0xb55ec8c6a96e00ff69cea11873f88e486b24e663321267cd0b20e6119d5ea637
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 154 leaves
+    zz_key_change_test.go:196:    payment 22 (account 5 to account 2): 122 tokens, tx 0x68756f36a895a13ea78618cd0ae0075d5991c1547dc86e60874c4332ee8745d7
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 157 leaves
+    zz_key_change_test.go:196:    payment 23 (account 5 to account 3): 123 tokens, tx 0xf8a9d1168b8ff664586479d23ec9a27e489379b79f128a268b367249cb2c9f58
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 160 leaves
+    zz_key_change_test.go:196:    payment 24 (account 5 to account 4): 124 tokens, tx 0x9c33fdda59dc27614295acdcb025a6ad86efb87dc7e3c9a479b0abfad0008428
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 163 leaves
+    zz_key_change_test.go:196:    payment 25 (account 5 to account 6): 125 tokens, tx 0xd53c46b896a7876d669fc25549831da6dad2aa56ccf290132ac2ede137389e69
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 166 leaves
+    zz_key_change_test.go:196:    payment 26 (account 6 to account 1): 126 tokens, tx 0xbc44a4f49724275e8c6ec67309506f941753d66b3a44e098082b4d5c165c75f4
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 169 leaves
+    zz_key_change_test.go:196:    payment 27 (account 6 to account 2): 127 tokens, tx 0x5ef5b2114bfcccb1d2dcece0221676f65018aaa92edd363bc7fe97a4f8504599
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 172 leaves
+    zz_key_change_test.go:196:    payment 28 (account 6 to account 3): 128 tokens, tx 0xd5e09dfc92dac470e4ba2ca2c431ebc2eccee4df80df2648b90673d3ff8a60ed
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 175 leaves
+    zz_key_change_test.go:196:    payment 29 (account 6 to account 4): 129 tokens, tx 0xd35ebbc6a2b390ee4f5623e721dc1e62bb7b383c0566989aecb81f2376dcaf60
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 178 leaves
+    zz_key_change_test.go:196:    payment 30 (account 6 to account 5): 130 tokens, tx 0xbcee1c7cb2ed5fa84138d5b6cf118b355eef7ca78a46b0433caec1641c5a0a48
+    zz_known_payer_test.go:159: 6 registrations: call and events both show the account's address, spend key and view key
+    zz_known_payer_test.go:160: 30 deposits: the call shows the depositor's address and spend key, the events show the address
+    zz_known_payer_test.go:161: 30 payments: none shows an address, spend key or view key of any of the 6 accounts
+--- PASS: TestPaymentNamesNobody (47.08s)
+PASS
+ok  	enygma_retail_payments/test	47.099s

@@ -1,0 +1,304 @@
+{
+ "run_utc": "2026-12-23T10-04Z",
+ "cut_short": [],
+ "results": [
+  {
+   "network": "fhenix_indicator_balances",
+   "balanceOfIsIndicator": true,
+   "holders_read": 12,
+   "rows": [
+    {
+     "holder": "0x445f0244690fe2d920f0165324822a7dcece1a26",
+     "balanceOf": 7984.0003
+    },
+    {
+     "holder": "0x0d850ce5e40e604e0249dfee2a693d65171dd0b8",
+     "balanceOf": 7984.0188
+    },
+    {
+     "holder": "0x10eb20794b6f513c0c2b95c44427e3a154a1d573",
+     "balanceOf": 7984.0003
+    },
+    {
+     "holder": "0xcfaa1a7502ad7280a98bf71463e56e2ea87d11d3",
+     "balanceOf": 7984.0002
+    },
+    {
+     "holder": "0xd5ef0cdf8395abd09ddf4e0ce910f273f7b6e9b7",
+     "balanceOf": 7984.0001
+    },
+    {
+     "holder": "0x9b6fce1344a90edb43ad8b14d4a970b28ce17f78",
+     "balanceOf": 7984.0002
+    },
+    {
+     "holder": "0xac20bfac11f47c870b5d7c6723ff2114dee2bb9c",
+     "balanceOf": 7984.0
+    },
+    {
+     "holder": "0x7f0b7b7b8a20fb817b2943fa7206be83053f07c6",
+     "balanceOf": 7984.0
+    },
+    {
+     "holder": "0x16efa79bca6eafda9e80a987bf595bfd537526c2",
+     "balanceOf": 7984.0001
+    },
+    {
+     "holder": "0xdbdd04ba0b4ca29507427ed9946337e3f2bd864a",
+     "balanceOf": 7984.0
+    },
+    {
+     "holder": "0x228edd2c5ef8253efa1b9bd12df0209de26b86bc",
+     "balanceOf": 7984.0003
+    },
+    {
+     "holder": "0xb91ad920075d40017dee6953191aab0c8b5c0c16",
+     "balanceOf": 7984.0002
+    }
+   ]
+  },
+  {
+   "network": "oasis_sapphire",
+   "status": "mainnet",
+   "chain_id": 23294,
+   "tx": "0x2b15c7e15435760e24b7eebec13b5041c121a97fe682a29a66239cfcab256652",
+   "time_utc": "2026-12-22T17:31:54Z",
+   "encrypted_calls_in_newest_100": null,
+   "visible_caller": "0xafb98253ceaa31f5de44d4d3c39c4c15900e36a4",
+   "visible_contract": "0x2e4c685357b86e22709af969c6a0e32c8a43f744",
+   "visible_native_value": 0,
+   "call_data_start": "0xa264626f6479a462706b5820801996000e70caa1",
+   "call_data_format": "encrypted/x25519-deoxysii",
+   "second_source_agrees": true
+  },
+  {
+   "network": "ethereum_zama_cUSDC",
+   "status": "mainnet",
+   "chain_id": 1,
+   "tx": "0x6e24a509c1525dfc16c8a598e12d35e200d75cf21533f7da88c58f69d165ec79",
+   "block": 26684784,
+   "time_utc": "2026-12-22 08:36:59",
+   "tx_succeeded": true,
+   "visible_token": [
+    "0xe978f22157048e5db8e5d07971376e86671672b2",
+    "cUSDC"
+   ],
+   "backing": {
+    "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "is_circle_usdc": true
+   },
+   "observers_on_chain": [],
+   "visible_sender": "0x5069bff74f1c4a4f78887c36353abaa2e72f5f80",
+   "visible_receiver": "0xa461f75b2f1fa85f34a4de8ee52f2f560068306e",
+   "amount_field_raw": "0xc7e2cff76fb1b7f1122b8a3f2d145d7b790628328aff00000000000000010500",
+   "sender_balance_as_seen_by_stranger": {
+    "confidentialBalanceOf(address)": "0xd10bc895133cc8a3b9cf1e7347b1f3cb196b25d731ff00000000000000010500",
+    "balanceOf(address)": "call failed: s://ethereum-rpc.publicnode.com: {'code': 3, 'message': 'execution reverted', 'data': '0x'"
+   },
+   "auditor_address_in_event": null,
+   "fee_payer": "0x5069bff74f1c4a4f78887c36353abaa2e72f5f80",
+   "method_selector": "0x2fb74e62",
+   "second_source": "https://rpc.mevblocker.io",
+   "second_source_agrees": true
+  },
+  {
+   "network": "arbitrum_fhenix_fUSDC",
+   "status": "mainnet",
+   "chain_id": 42161,
+   "tx": "0x7a65c090c6387d21f2ac1f60d37ee1119cb695691886a1b89dfc03b3df44a33a",
+   "block": 535612853,
+   "time_utc": "2026-12-22 08:23:23",
+   "tx_succeeded": true,
+   "visible_token": [
+    "0xaaf2bf3beb6a3660acd3d3710c64ba255455275b",
+    "fUSDC"
+   ],
+   "backing": {
+    "underlying": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+    "is_circle_usdc": true
+   },
+   "observers_on_chain": null,
+   "visible_sender": "0x7f0b7b7b8a20fb817b2943fa7206be83053f07c6",
+   "visible_receiver": "0xac20bfac11f47c870b5d7c6723ff2114dee2bb9c",
+   "amount_field_raw": "0xcf3f89f019053e4c8d5061fe64e74ad94e3fb37883e5235498c56ed7c89a0500",
+   "sender_balance_as_seen_by_stranger": {
+    "confidentialBalanceOf(address)": "0x3bc8444242c4abeca92467f7f481c6b7df482f4322ead526e378e2f420fb0500",
+    "balanceOf(address)": "0x00000000000000000000000000000000000000000000000000000001dbe22c00"
+   },
+   "auditor_address_in_event": null,
+   "fee_payer": "0x7f0b7b7b8a20fb817b2943fa7206be83053f07c6",
+   "method_selector": "0x2fb74e62",
+   "second_source": "https://arbitrum.drpc.org",
+   "second_source_agrees": true
+  },
+  {
+   "network": "coti_pUSDCe",
+   "status": "mainnet",
+   "chain_id": 2632500,
+   "tx": "0xc3568ea0ed5c118b67857943b26359cca9c90fb4da178fd744899b0e129b193d",
+   "block": 9928075,
+   "time_utc": "2026-10-18 10:46:05",
+   "tx_succeeded": true,
+   "visible_token": [
+    "0x63c9a1d05471fc8d47c83968725dcfdcb5410392",
+    "p.USDC.e"
+   ],
+   "backing": {
+    "underlying": null,
+    "is_circle_usdc": null
+   },
+   "observers_on_chain": null,
+   "visible_sender": "0x491dc223bb95323bbf5d10475e098a24af968dc7",
+   "visible_receiver": "0x51fe385ef49ef07d224006b1a01b0c8dd0a95f4e",
+   "amount_field_raw": "0xb3738a5526c1af10e7e539a3147cad58b146425bd5344b160f3e0cf2ce79e35fd723dfa10cfc1474e08d6a075c582d374b39000962bbd3c248672b6cbdcf0e479630d4be46f175952e2394d7a40c4265846b2455c8911259c6dcbcaa415bdeeffdb157d8557791e09e7cd0ec791dd281d17981ddfa1ccff4393e0eccc3b34131",
+   "sender_balance_as_seen_by_stranger": {
+    "confidentialBalanceOf(address)": "call failed: https://mainnet.coti.io/rpc: {'code': -32000, 'message': 'execution reverted'",
+    "balanceOf(address)": "0x070efd8859717fdd2d36d9ccf3f0e2b2c9d0a4fa02cdd0bbc31f3edc16caa20f9eecc36c94bc840c613118f321a13b992b24f08e9755b3f89ee9ee2c5f8ca335"
+   },
+   "auditor_address_in_event": null,
+   "fee_payer": "0x491dc223bb95323bbf5d10475e098a24af968dc7",
+   "method_selector": "0x83ae57f4",
+   "second_source": "https://mainnet.cotiscan.io/api/v2/transactions/0xc3568ea0ed5c118b67857943b26359cca9c90fb4da178fd744899b0e129b193d",
+   "second_source_agrees": true
+  },
+  {
+   "network": "avalanche_eERC",
+   "status": "mainnet",
+   "chain_id": 43114,
+   "tx": "0xe145c0cefbcb899723b6d7f43053d9d5a81c918aa6ed0216ff72e5b03cdb44ee",
+   "block": 102862262,
+   "time_utc": "2026-12-11 17:33:04",
+   "tx_succeeded": true,
+   "visible_token": [
+    "0x38865385e5c037c8c11b039861899139cfcafba4",
+    "eUSDC"
+   ],
+   "backing": {
+    "underlying": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+    "is_circle_usdc": true
+   },
+   "observers_on_chain": null,
+   "visible_sender": "0x38584016aa1f308ea594e42a40b02aa0bd400ea7",
+   "visible_receiver": "0xed54869873a58df27d5fa6bdbc39cffa38e6740d",
+   "amount_field_raw": "0x03b07ac90b07e9f0bb1ad97327d9862f09128919703033e3370fe4b1f089deb91d291d1d6f0e4de9d150946e433b31eb2f97bd9bf1eaaef69b1b4afd5062f9bf215498e9c398366cdf5ceb2ae2d96ae2f2eb7dcc4826a34e18fda1e0478a3ada171079e8b193812c81e41f97da6bbf233ef8318be3e085e0609b622cbc76ac191c5f5cb0d25e4e8d5e4514bd9c57f4297d1d2b02d81dfe581978ea1c732271d914bbf85e9f6e6a91f56b0932a6db665c35519c78576f8107fde3fcbb3232923700000000000000000000000000000000fbb58af04a714d7dc9de6a36b8cc73ea",
+   "sender_balance_as_seen_by_stranger": {
+    "confidentialBalanceOf(address)": "call failed: //api.avax.network/ext/bc/C/rpc: {'code': 3, 'message': 'execution reverted', 'data': '0x'",
+    "balanceOf(address)": "call failed: //api.avax.network/ext/bc/C/rpc: {'code': 3, 'message': 'execution reverted', 'data': '0x'",
+    "balanceOf(address,uint256) id 1": "0x2df73d832940df8bd943cbf690060be01dde226e483cb56f56d20248bb2f67a10cbda3f3bea4d7f4c9ba3ee9b418c222bcd26f41e049330b98a082f5da4690370c756f7f2381e358818aefc09c2674a4905a817c10f1efcf5e453b6becdd924a0ca91e303ec61b202c3967c45ee11b015c8f549705747c64e86d851129880da3000000000000000000000000000000000000000000000000000000000000000700000000000000000000000000000000000000000000000000000000000001c02fc688063683516c6747882715f14e09e47e0a033a0f17f8981db0c91b60f54e26407f5fedc3681d6cef0263001122243b02c3222f1c87585182517bb04845920b9dba406ee61517cbb705d9c57619c9e02760ba0b1a088ac14ded6db45020c216cd70c652fb2eba0fd526c2dfd682e087feac1323569e14c1f023cb65e3946209662a396e951559802e464b4c8b47b6b5a0fca11e1a9af855e1eb2b60de03df1bc4c11813072a695260284248f76e19a1653c2cc70c033253112e0ba8190fd70000000000000000000000000000000075a77e209694fc90b8faa41560f663ae00000000000000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "auditor_address_in_event": "0xe90bd47d0a00a1444c275266724b9db911ce7717",
+   "fee_payer": "0x38584016aa1f308ea594e42a40b02aa0bd400ea7",
+   "method_selector": "0x2d947610",
+   "second_source": "https://avalanche.drpc.org",
+   "second_source_agrees": true
+  },
+  {
+   "network": "rayls_enygma_public",
+   "status": "testnet pilot",
+   "chain_id": 7295799,
+   "tx": "0xcf7a92a97bfd5d4b3f6e07b299d8b058a194beaf4cd5f4990072caff11afc9d5",
+   "block": 29718633,
+   "time_utc": "2026-12-22T09:25:22.000000Z",
+   "tx_succeeded": true,
+   "vaults_touched": [
+    "rls_vault",
+    "shared_vault"
+   ],
+   "submitter": "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8",
+   "called_contract": "0x57029f958917c80db8cce0ab02d380fe9778b6c3",
+   "events": [
+    {
+     "event": "PriceUsed",
+     "contract": "0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A",
+     "address_params": {
+      "signer": "0x0B5d2D03449DF2D00eBeFefe0b010C2fF02Fcb0A"
+     },
+     "amount_params": {}
+    },
+    {
+     "event": "Nullifier",
+     "contract": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "Commitment",
+     "contract": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "Commitment",
+     "contract": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "EncryptedNote",
+     "contract": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "EncryptedNote",
+     "contract": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "Nullifier",
+     "contract": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "Commitment",
+     "contract": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "Commitment",
+     "contract": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "EncryptedNote",
+     "contract": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "EncryptedNote",
+     "contract": "0x97b5d78DBe06D8c8c843f87b5Aa2d8587b890795",
+     "address_params": {},
+     "amount_params": {}
+    },
+    {
+     "event": "Transfer",
+     "contract": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+     "address_params": {
+      "from": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "to": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95"
+     },
+     "amount_params": {
+      "value": "20160000000000000000"
+     }
+    },
+    {
+     "event": "FeeSettled",
+     "contract": "0x57029f958917C80Db8cce0ab02d380fE9778B6c3",
+     "address_params": {
+      "token": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA"
+     },
+     "amount_params": {
+      "amount": "154560000000000000000"
+     }
+    }
+   ],
+   "second_source": "explorer run by Rayls, like the node, so this is one operator, not two",
+   "second_source_agrees": true
+  }
+ ]
+}

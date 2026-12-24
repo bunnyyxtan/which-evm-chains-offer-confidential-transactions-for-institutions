@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-24T06:40:48+00:00",
+ "zone software": "tempo-zone/v0.6.0-a1c1678/x86_64-unknown-linux-gnu",
+ "main chain": "anvil/v1.11.0",
+ "organisations off, who reads a deposit into someone else's account": {
+  "a visitor with no pass": {
+   "sees": [],
+   "answers": {
+    "the payment by its number": "refused, HTTP 401",
+    "its receipt": "refused, HTTP 401",
+    "the block with all its payments": "refused, HTTP 401",
+    "records of money from the payer": "refused, HTTP 401",
+    "records of money to the receiver": "refused, HTTP 401",
+    "the payer's balance": "refused, HTTP 401",
+    "the receiver's balance": "refused, HTTP 401"
+   }
+  },
+  "another user of the zone": {
+   "sees": [],
+   "answers": {
+    "the payment by its number": [],
+    "its receipt": [],
+    "the block with all its payments": "refused, Sequencer only",
+    "records of money from the payer": [],
+    "records of money to the receiver": [],
+    "the payer's balance": "refused, Unauthorized()",
+    "the receiver's balance": "refused, Unauthorized()"
+   }
+  },
+  "the receiver": {
+   "sees": [
+    "receiver",
+    "amount",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [],
+    "its receipt": [],
+    "the block with all its payments": "refused, Sequencer only",
+    "records of money from the payer": [],
+    "records of money to the receiver": [
+     "receiver",
+     "amount"
+    ],
+    "the payer's balance": "refused, Unauthorized()",
+    "the receiver's balance": [
+     "receiver's balance"
+    ]
+   }
+  },
+  "the payer": {
+   "sees": [
+    "payer's balance"
+   ],
+   "answers": {
+    "the payment by its number": [],
+    "its receipt": [],
+    "the block with all its payments": "refused, Sequencer only",
+    "records of money from the payer": [],
+    "records of money to the receiver": [],
+    "the payer's balance": [
+     "payer's balance"
+    ],
+    "the receiver's balance": "refused, Unauthorized()"
+   }
+  },
+  "the zone's operator, on its own port": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "payer's balance",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [
+     "payer",
+     "amount"
+    ],
+    "its receipt": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block with all its payments": [
+     "payer",
+     "amount"
+    ],
+    "records of money from the payer": [],
+    "records of money to the receiver": [
+     "receiver",
+     "amount"
+    ],
+    "the payer's balance": [
+     "payer's balance"
+    ],
+    "the receiver's balance": [
+     "receiver's balance"
+    ]
+   }
+  }
+ },
+ "organisations off, the main chain shows": [
+  "payer",
+  "amount"
+ ],
+ "organisations off, a withdrawal shows on the main chain": [
+  "amount",
+  "paid"
+ ],
+ "organisations on, who reads a payment inside the zone": {
+  "a visitor with no pass": {
+   "sees": [],
+   "answers": {
+    "the payment by its number": "refused, HTTP 401",
+    "its receipt": "refused, HTTP 401",
+    "the block with all its payments": "refused, HTTP 401",
+    "records of money from the payer": "refused, HTTP 401",
+    "records of money to the receiver": "refused, HTTP 401",
+    "the payer's balance": "refused, HTTP 401",
+    "the receiver's balance": "refused, HTTP 401"
+   }
+  },
+  "another user of the zone": {
+   "sees": [],
+   "answers": {
+    "the payment by its number": [],
+    "its receipt": [],
+    "the block with all its payments": "refused, Sequencer only",
+    "records of money from the payer": [],
+    "records of money to the receiver": [],
+    "the payer's balance": "refused, Unauthorized()",
+    "the receiver's balance": "refused, Unauthorized()"
+   }
+  },
+  "the receiver": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [],
+    "its receipt": [],
+    "the block with all its payments": "refused, Sequencer only",
+    "records of money from the payer": [],
+    "records of money to the receiver": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the payer's balance": "refused, Unauthorized()",
+    "the receiver's balance": [
+     "receiver's balance"
+    ]
+   }
+  },
+  "the payer": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "payer's balance"
+   ],
+   "answers": {
+    "the payment by its number": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "its receipt": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block with all its payments": "refused, Sequencer only",
+    "records of money from the payer": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "records of money to the receiver": [],
+    "the payer's balance": [
+     "payer's balance"
+    ],
+    "the receiver's balance": "refused, Unauthorized()"
+   }
+  },
+  "the zone's operator, on its own port": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "payer's balance",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "its receipt": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block with all its payments": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "records of money from the payer": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "records of money to the receiver": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the payer's balance": [
+     "payer's balance"
+    ],
+    "the receiver's balance": [
+     "receiver's balance"
+    ]
+   }
+  },
+  "the organisation's admin": {
+   "sees": [
+    "payer",
+    "receiver",
+    "amount",
+    "payer's balance",
+    "receiver's balance"
+   ],
+   "answers": {
+    "the payment by its number": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "its receipt": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the block with all its payments": "refused, Sequencer only",
+    "records of money from the payer": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "records of money to the receiver": [
+     "payer",
+     "receiver",
+     "amount"
+    ],
+    "the payer's balance": [
+     "payer's balance"
+    ],
+    "the receiver's balance": [
+     "receiver's balance"
+    ]
+   }
+  }
+ },
+ "organisations on, records on the main chain since that payment": 1,
+ "of them settling its block": 1,
+ "organisations on, the main chain shows": [],
+ "steps": [
+  {
+   "step": "a private payment, as a deposit into the receiver's zone account",
+   "from": "payer",
+   "to": "receiver",
+   "went through": true,
+   "reason": null
+  },
+  {
+   "step": "a payment between two accounts inside the zone",
+   "from": "payer",
+   "to": "receiver",
+   "went through": false,
+   "reason": "it failed inside the zone, Unauthorized()"
+  },
+  {
+   "step": "the token's issuer blocked the receiver",
+   "from": "payer",
+   "to": "receiver",
+   "went through": false,
+   "reason": "the zone sent the money back"
+  },
+  {
+   "step": "same, a receiver who is not blocked",
+   "from": "payer",
+   "to": "other",
+   "went through": true,
+   "reason": null
+  },
+  {
+   "step": "the issuer took the block away",
+   "from": "payer",
+   "to": "receiver",
+   "went through": true,
+   "reason": null
+  },
+  {
+   "step": "the zone's admin paused the zone",
+   "from": "payer",
+   "to": "receiver",
+   "went through": false,
+   "reason": "the main chain refused the deposit, PortalIsPaused()"
+  },
+  {
+   "step": "the admin ended the pause",
+   "from": "payer",
+   "to": "receiver",
+   "went through": true,
+   "reason": null
+  },
+  {
+   "step": "before the organisation allowed payments between its members",
+   "from": "payer",
+   "to": "receiver",
+   "went through": false,
+   "reason": "it failed inside the zone, OrgPolicyForbids()"
+  },
+  {
+   "step": "a payment inside the zone, between two members",
+   "from": "payer",
+   "to": "receiver",
+   "went through": true,
+   "reason": null
+  },
+  {
+   "step": "the token's issuer blocked the payer",
+   "from": "payer",
+   "to": "receiver",
+   "went through": false,
+   "reason": "it failed inside the zone, PolicyForbids()"
+  },
+  {
+   "step": "the issuer took the block away",
+   "from": "payer",
+   "to": "receiver",
+   "went through": true,
+   "reason": null
+  }
+ ],
+ "a pause lasts at most, seconds": 2592000
+}

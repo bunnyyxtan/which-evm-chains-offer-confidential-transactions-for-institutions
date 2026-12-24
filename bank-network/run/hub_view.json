@@ -1,0 +1,43 @@
+{
+ "hub_blocks_with_the_payment": [
+  6196,
+  6214
+ ],
+ "hub_transactions": 6,
+ "transactions_on_the_hub_containing": {
+  "payment_amount": 0,
+  "issued_amount": 0,
+  "receiving_wallet": 0,
+  "sending_wallet": 3
+ },
+ "control_1_hub_blocks_when_the_token_was_issued": {
+  "blocks": [
+   690,
+   760
+  ],
+  "payment_amount": 0,
+  "issued_amount": 2,
+  "receiving_wallet": 0,
+  "sending_wallet": 11
+ },
+ "control_2_own_chain_of_bank_B": {
+  "blocks": [
+   10303,
+   10331
+  ],
+  "payment_amount": 1,
+  "issued_amount": 0,
+  "receiving_wallet": 1,
+  "sending_wallet": 1
+ },
+ "control_3_hub_blocks_with_no_payment": {
+  "blocks": [
+   6136,
+   6195
+  ],
+  "payment_amount": 0,
+  "issued_amount": 0,
+  "receiving_wallet": 0,
+  "sending_wallet": 7
+ }
+}

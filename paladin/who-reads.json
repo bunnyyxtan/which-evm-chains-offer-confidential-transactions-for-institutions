@@ -1,0 +1,506 @@
+{
+ "run_utc": "2026-12-23T14:18:10+00:00",
+ "token": "0x8d8746aaafb89e98de4999c66a6b6b38f774dc6f",
+ "notary mode": "basic",
+ "blocks searched": [
+  164,
+  169
+ ],
+ "transactions searched": 5,
+ "should be hidden, found on the shared ledger": {
+  "payment 1 amount": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "payment 1 change": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "payment 2 amount": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "payment 2 change": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "issued amount": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "bank A wallet": {
+   "hex": []
+  },
+  "bank B wallet": {
+   "hex": []
+  },
+  "bank C wallet": {
+   "hex": []
+  },
+  "memo text": {
+   "hex": []
+  }
+ },
+ "should be public, found on the shared ledger": {
+  "control amount": {
+   "hex, 32 bytes": [
+    "0x704b4095a1b9a4cb1f538370a9d42d0e2b931be5223a80277fbda3967e2220a0"
+   ],
+   "hex, short": [
+    "0x704b4095a1b9a4cb1f538370a9d42d0e2b931be5223a80277fbda3967e2220a0"
+   ],
+   "digits as text": []
+  },
+  "control address": {
+   "hex": [
+    "0x704b4095a1b9a4cb1f538370a9d42d0e2b931be5223a80277fbda3967e2220a0"
+   ]
+  },
+  "notary wallet": {
+   "hex": [
+    "0x1492903e6a78c892be6f8f394a9f007aa378dd8caebc0fe00f18b6c3e441f06d",
+    "0xcd5240d51e6e0488b2e86206c81201931ebaa0acc28503381fc30e9ca5ba0133",
+    "0x11166f21dd23212fa49c0d681988b31ea673bc64838ed261f88c4f0a3b377f00",
+    "0x0bfe0d8ca5f92bc925fbbc526cdf4df12418a2e10528a5accfbafd157493e28e",
+    "0x704b4095a1b9a4cb1f538370a9d42d0e2b931be5223a80277fbda3967e2220a0"
+   ]
+  },
+  "coin id 0x4bed91a1": {
+   "hex": [
+    "0x0bfe0d8ca5f92bc925fbbc526cdf4df12418a2e10528a5accfbafd157493e28e"
+   ]
+  },
+  "coin id 0xa9ffb744": {
+   "hex": [
+    "0x0bfe0d8ca5f92bc925fbbc526cdf4df12418a2e10528a5accfbafd157493e28e"
+   ]
+  },
+  "coin id 0x14cba613": {
+   "hex": [
+    "0x11166f21dd23212fa49c0d681988b31ea673bc64838ed261f88c4f0a3b377f00",
+    "0x0bfe0d8ca5f92bc925fbbc526cdf4df12418a2e10528a5accfbafd157493e28e"
+   ]
+  },
+  "coin id 0xabc0f0b9": {
+   "hex": [
+    "0x11166f21dd23212fa49c0d681988b31ea673bc64838ed261f88c4f0a3b377f00"
+   ]
+  },
+  "coin id 0x7ff8275d": {
+   "hex": [
+    "0xcd5240d51e6e0488b2e86206c81201931ebaa0acc28503381fc30e9ca5ba0133",
+    "0x11166f21dd23212fa49c0d681988b31ea673bc64838ed261f88c4f0a3b377f00"
+   ]
+  }
+ },
+ "payment 1 on the shared ledger": {
+  "block": 167,
+  "signed by": "notary",
+  "to": "0x8d8746aaafb89e98de4999c66a6b6b38f774dc6f",
+  "log": {
+   "address": "0x8d8746aaafb89e98de4999c66a6b6b38f774dc6f",
+   "topics": [
+    "0x5c8f21be56ffd5f821a2df89667130d3c251c8df22c0d4b1f3677b4b54bb707b",
+    "0x0000000000000000000000007efc2360428b09c58735ac772b9a14991f51d946"
+   ],
+   "data": "0x309a4761b9ba4f39b1f68f46674fc06b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000001c000000000000000000000000000000000000000000000000000000000000000017ff8275dbe304e8c98fbc583e3d5cca230fea94d7943afaf6920d624949760f2000000000000000000000000000000000000000000000000000000000000000214cba6134a64e1e5c487c6161a005f16151ba83ae45bc4487bc63932002cd3c4abc0f0b97b55bd978c648ce8aea737978c74e56133b30548ba9e432727be37bd0000000000000000000000000000000000000000000000000000000000000041cd6f92c799ae470860674391621db622fb117990057f8d5ad651876c4021ea5d4748e0b50074ca314499b90f28fbe4e0a7281aff6ab778bcc7bd4704e1be0cdc000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000840002000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000002e936c41e4109c44d3abf51114c90d43a71b9b17fa13754a794dd7f390469f0b4e0949f9cb43c49896b1c590dcc536d1476639746cf4a309caa0954fe87e0bc0f00000000000000000000000000000000000000000000000000000000",
+   "blockNumber": "0xa7",
+   "transactionHash": "0x11166f21dd23212fa49c0d681988b31ea673bc64838ed261f88c4f0a3b377f00",
+   "transactionIndex": "0x0",
+   "blockHash": "0x4d079d1a47767860ff96f8a5b1e3e191a0303fc31f26b0d40ff5514d9550ba87",
+   "logIndex": "0x0",
+   "removed": false
+  }
+ },
+ "payment 2 on the shared ledger": {
+  "block": 168,
+  "signed by": "notary",
+  "to": "0x8d8746aaafb89e98de4999c66a6b6b38f774dc6f",
+  "log": {
+   "address": "0x8d8746aaafb89e98de4999c66a6b6b38f774dc6f",
+   "topics": [
+    "0x5c8f21be56ffd5f821a2df89667130d3c251c8df22c0d4b1f3677b4b54bb707b",
+    "0x0000000000000000000000007efc2360428b09c58735ac772b9a14991f51d946"
+   ],
+   "data": "0xc94f77450ef44592a8045955d96606260000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000000e0000000000000000000000000000000000000000000000000000000000000014000000000000000000000000000000000000000000000000000000000000001c0000000000000000000000000000000000000000000000000000000000000000114cba6134a64e1e5c487c6161a005f16151ba83ae45bc4487bc63932002cd3c400000000000000000000000000000000000000000000000000000000000000024bed91a1e13e2c8f9ef0784988b5f91e73d701e18f3285b5935fe2c7281784c2a9ffb7448b0317bb3a1c38d3da9bb28ff4e032f4d9be448c8728c0e17118f9e400000000000000000000000000000000000000000000000000000000000000419faeaaed53b38732dba19561dbd76b5ff3de177ad606220d2c74211fc09070b9608e255b1283044aa11cefe970e248e4b41cc726374612265e711ecddebaecf1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000840002000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000002324a01e080e530c4ca6f155fe38c89e14310a2964800eb38a555f33bef4deca2d7f5c46a2a11414126765f0374aba42bed0590ac7d985688690c652bc57124a000000000000000000000000000000000000000000000000000000000",
+   "blockNumber": "0xa8",
+   "transactionHash": "0x0bfe0d8ca5f92bc925fbbc526cdf4df12418a2e10528a5accfbafd157493e28e",
+   "transactionIndex": "0x0",
+   "blockHash": "0x283af11adce8621c0fe709fb4ab3a081753ba4ccacc3d14ebbd52a181fc49cfa",
+   "logIndex": "0x0",
+   "removed": false
+  }
+ },
+ "the coin made for bank B in payment 1 is named again when it is spent in payment 2": true,
+ "after payment 1": {
+  "1": {
+   "coins it can read, spent or not": [
+    {
+     "owner": "bankb",
+     "amount": 4242171700000000123,
+     "id": "0x14cba6134a64e1e5c487c6161a005f16151ba83ae45bc4487bc63932002cd3c4"
+    },
+    {
+     "owner": "banka",
+     "amount": 4757845600000000648,
+     "id": "0xabc0f0b97b55bd978c648ce8aea737978c74e56133b30548ba9e432727be37bd"
+    },
+    {
+     "owner": "banka",
+     "amount": 9000017300000000771,
+     "id": "0x7ff8275dbe304e8c98fbc583e3d5cca230fea94d7943afaf6920d624949760f2"
+    }
+   ],
+   "record of this payment": {
+    "spent": [
+     {
+      "amount": "9000017300000000771",
+      "owner": "0x1376219341fb8d90f4359555d2e998455a5b18c9",
+      "salt": "0x7038f53c74949ca7898bc41c3ba869e49be94267cd9662f6ef48bc5f8fb967a8"
+     }
+    ],
+    "confirmed": [
+     {
+      "amount": "4242171700000000123",
+      "owner": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0x7a1c6e0119816b652d473d86624a0ec3710d0908724061ac900bf1d63435210d"
+     },
+     {
+      "amount": "4757845600000000648",
+      "owner": "0x1376219341fb8d90f4359555d2e998455a5b18c9",
+      "salt": "0xdec45f9beb7d89c98fe7cbe98123667def1a1594dee092c37bd623dfad1817af"
+     }
+    ],
+    "info": [
+     {
+      "salt": "0xa03c4d7b9f0c529103d7c65d424f8762e7aa1bee820812a9d60659d4f6629f3c",
+      "states": [
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0x1376219341fb8d90f4359555d2e998455a5b18c9",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833"
+        ],
+        "state": "0xe0949f9cb43c49896b1c590dcc536d1476639746cf4a309caa0954fe87e0bc0f"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0x1376219341fb8d90f4359555d2e998455a5b18c9",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833"
+        ],
+        "state": "0x14cba6134a64e1e5c487c6161a005f16151ba83ae45bc4487bc63932002cd3c4"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0x1376219341fb8d90f4359555d2e998455a5b18c9"
+        ],
+        "state": "0xabc0f0b97b55bd978c648ce8aea737978c74e56133b30548ba9e432727be37bd"
+       }
+      ]
+     },
+     {
+      "data": "0x6d656d6f2d6136376265346439653561353463333262346633633335336136666634616331",
+      "from": "0x1376219341fb8d90f4359555d2e998455a5b18c9",
+      "salt": "0xab13d23ae12f0a3f6677cfa7e30465aba17aea68b48d973e86c7e654cbb8a60b",
+      "variant": "2"
+     }
+    ]
+   }
+  },
+  "2": {
+   "coins it can read, spent or not": [
+    {
+     "owner": "bankb",
+     "amount": 4242171700000000123,
+     "id": "0x14cba6134a64e1e5c487c6161a005f16151ba83ae45bc4487bc63932002cd3c4"
+    }
+   ],
+   "record of this payment": {
+    "confirmed": [
+     {
+      "amount": "4242171700000000123",
+      "owner": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0x7a1c6e0119816b652d473d86624a0ec3710d0908724061ac900bf1d63435210d"
+     }
+    ],
+    "info": [
+     {
+      "salt": "0xa03c4d7b9f0c529103d7c65d424f8762e7aa1bee820812a9d60659d4f6629f3c",
+      "states": [
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0x1376219341fb8d90f4359555d2e998455a5b18c9",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833"
+        ],
+        "state": "0xe0949f9cb43c49896b1c590dcc536d1476639746cf4a309caa0954fe87e0bc0f"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0x1376219341fb8d90f4359555d2e998455a5b18c9",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833"
+        ],
+        "state": "0x14cba6134a64e1e5c487c6161a005f16151ba83ae45bc4487bc63932002cd3c4"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0x1376219341fb8d90f4359555d2e998455a5b18c9"
+        ],
+        "state": "0xabc0f0b97b55bd978c648ce8aea737978c74e56133b30548ba9e432727be37bd"
+       }
+      ]
+     },
+     {
+      "data": "0x6d656d6f2d6136376265346439653561353463333262346633633335336136666634616331",
+      "from": "0x1376219341fb8d90f4359555d2e998455a5b18c9",
+      "salt": "0xab13d23ae12f0a3f6677cfa7e30465aba17aea68b48d973e86c7e654cbb8a60b",
+      "variant": "2"
+     }
+    ]
+   }
+  },
+  "3": {
+   "coins it can read, spent or not": [],
+   "record of this payment": {}
+  }
+ },
+ "after payment 2": {
+  "1": {
+   "coins it can read, spent or not": [
+    {
+     "owner": "bankc",
+     "amount": 1313717900000000457,
+     "id": "0x4bed91a1e13e2c8f9ef0784988b5f91e73d701e18f3285b5935fe2c7281784c2"
+    },
+    {
+     "owner": "bankb",
+     "amount": 2928453799999999666,
+     "id": "0xa9ffb7448b0317bb3a1c38d3da9bb28ff4e032f4d9be448c8728c0e17118f9e4"
+    },
+    {
+     "owner": "bankb",
+     "amount": 4242171700000000123,
+     "id": "0x14cba6134a64e1e5c487c6161a005f16151ba83ae45bc4487bc63932002cd3c4"
+    },
+    {
+     "owner": "banka",
+     "amount": 4757845600000000648,
+     "id": "0xabc0f0b97b55bd978c648ce8aea737978c74e56133b30548ba9e432727be37bd"
+    },
+    {
+     "owner": "banka",
+     "amount": 9000017300000000771,
+     "id": "0x7ff8275dbe304e8c98fbc583e3d5cca230fea94d7943afaf6920d624949760f2"
+    }
+   ],
+   "record of this payment": {
+    "spent": [
+     {
+      "amount": "4242171700000000123",
+      "owner": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0x7a1c6e0119816b652d473d86624a0ec3710d0908724061ac900bf1d63435210d"
+     }
+    ],
+    "confirmed": [
+     {
+      "amount": "1313717900000000457",
+      "owner": "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275",
+      "salt": "0x25549fc39899e5e7091b6d8068ca98f878bfe915f9c71975ed1f6320a07abd8f"
+     },
+     {
+      "amount": "2928453799999999666",
+      "owner": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0x005c04e61bb815ccd26ca09b5b49eeaa00c11691de12cf4aa7fd3a3abe38378d"
+     }
+    ],
+    "info": [
+     {
+      "salt": "0x594d4561a4c64ec135d0db61da2c9ddd5f29f88a3321fe55cf0521b3ac978451",
+      "states": [
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+         "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275"
+        ],
+        "state": "0xd7f5c46a2a11414126765f0374aba42bed0590ac7d985688690c652bc57124a0"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+         "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275"
+        ],
+        "state": "0x4bed91a1e13e2c8f9ef0784988b5f91e73d701e18f3285b5935fe2c7281784c2"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833"
+        ],
+        "state": "0xa9ffb7448b0317bb3a1c38d3da9bb28ff4e032f4d9be448c8728c0e17118f9e4"
+       }
+      ]
+     },
+     {
+      "data": "0x",
+      "from": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0xa31efc6f5bdfe7dc2d8b000a6b0e46d087013e0fdcc296f6e13f969893e602fe",
+      "variant": "2"
+     }
+    ]
+   }
+  },
+  "2": {
+   "coins it can read, spent or not": [
+    {
+     "owner": "bankc",
+     "amount": 1313717900000000457,
+     "id": "0x4bed91a1e13e2c8f9ef0784988b5f91e73d701e18f3285b5935fe2c7281784c2"
+    },
+    {
+     "owner": "bankb",
+     "amount": 2928453799999999666,
+     "id": "0xa9ffb7448b0317bb3a1c38d3da9bb28ff4e032f4d9be448c8728c0e17118f9e4"
+    },
+    {
+     "owner": "bankb",
+     "amount": 4242171700000000123,
+     "id": "0x14cba6134a64e1e5c487c6161a005f16151ba83ae45bc4487bc63932002cd3c4"
+    }
+   ],
+   "record of this payment": {
+    "spent": [
+     {
+      "amount": "4242171700000000123",
+      "owner": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0x7a1c6e0119816b652d473d86624a0ec3710d0908724061ac900bf1d63435210d"
+     }
+    ],
+    "confirmed": [
+     {
+      "amount": "1313717900000000457",
+      "owner": "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275",
+      "salt": "0x25549fc39899e5e7091b6d8068ca98f878bfe915f9c71975ed1f6320a07abd8f"
+     },
+     {
+      "amount": "2928453799999999666",
+      "owner": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0x005c04e61bb815ccd26ca09b5b49eeaa00c11691de12cf4aa7fd3a3abe38378d"
+     }
+    ],
+    "info": [
+     {
+      "salt": "0x594d4561a4c64ec135d0db61da2c9ddd5f29f88a3321fe55cf0521b3ac978451",
+      "states": [
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+         "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275"
+        ],
+        "state": "0xd7f5c46a2a11414126765f0374aba42bed0590ac7d985688690c652bc57124a0"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+         "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275"
+        ],
+        "state": "0x4bed91a1e13e2c8f9ef0784988b5f91e73d701e18f3285b5935fe2c7281784c2"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833"
+        ],
+        "state": "0xa9ffb7448b0317bb3a1c38d3da9bb28ff4e032f4d9be448c8728c0e17118f9e4"
+       }
+      ]
+     },
+     {
+      "data": "0x",
+      "from": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0xa31efc6f5bdfe7dc2d8b000a6b0e46d087013e0fdcc296f6e13f969893e602fe",
+      "variant": "2"
+     }
+    ]
+   }
+  },
+  "3": {
+   "coins it can read, spent or not": [
+    {
+     "owner": "bankc",
+     "amount": 1313717900000000457,
+     "id": "0x4bed91a1e13e2c8f9ef0784988b5f91e73d701e18f3285b5935fe2c7281784c2"
+    }
+   ],
+   "record of this payment": {
+    "confirmed": [
+     {
+      "amount": "1313717900000000457",
+      "owner": "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275",
+      "salt": "0x25549fc39899e5e7091b6d8068ca98f878bfe915f9c71975ed1f6320a07abd8f"
+     }
+    ],
+    "info": [
+     {
+      "salt": "0x594d4561a4c64ec135d0db61da2c9ddd5f29f88a3321fe55cf0521b3ac978451",
+      "states": [
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+         "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275"
+        ],
+        "state": "0xd7f5c46a2a11414126765f0374aba42bed0590ac7d985688690c652bc57124a0"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+         "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275"
+        ],
+        "state": "0x4bed91a1e13e2c8f9ef0784988b5f91e73d701e18f3285b5935fe2c7281784c2"
+       },
+       {
+        "participants": [
+         "0x7efc2360428b09c58735ac772b9a14991f51d946",
+         "0xb97456fe8c65abd125ffbee0da1047caa9279833"
+        ],
+        "state": "0xa9ffb7448b0317bb3a1c38d3da9bb28ff4e032f4d9be448c8728c0e17118f9e4"
+       }
+      ]
+     },
+     {
+      "data": "0x",
+      "from": "0xb97456fe8c65abd125ffbee0da1047caa9279833",
+      "salt": "0xa31efc6f5bdfe7dc2d8b000a6b0e46d087013e0fdcc296f6e13f969893e602fe",
+      "variant": "2"
+     }
+    ]
+   }
+  }
+ },
+ "amounts": {
+  "issued": 9000017300000000771,
+  "payment 1": 4242171700000000123,
+  "payment 2": 1313717900000000457
+ },
+ "wallets": {
+  "0x7efc2360428b09c58735ac772b9a14991f51d946": "notary",
+  "0x1376219341fb8d90f4359555d2e998455a5b18c9": "banka",
+  "0xb97456fe8c65abd125ffbee0da1047caa9279833": "bankb",
+  "0x853bfa69c664ac7fd6f3ef5fd8720f2d9ab84275": "bankc"
+ },
+ "memo": "0x6d656d6f2d6136376265346439653561353463333262346633633335336136666634616331"
+}

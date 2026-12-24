@@ -1,0 +1,71 @@
+{
+ "last_block_utc": "2026-12-23T21-32Z",
+ "run_utc": "2026-12-24T06-32Z",
+ "last_block": 55316350,
+ "servers": [
+  "https://rpc.tempo.xyz",
+  "https://tempo.drpc.org"
+ ],
+ "zones": {
+  "1": {
+   "portal": "0x5ad0000000000000000000000000000000000001",
+   "deposits": 60700,
+   "withdrawals": 61105,
+   "withdrawals_that_failed_and_came_back": 9,
+   "deposits_refused": 4,
+   "own_count_of_the_contract": 60709,
+   "tokens_whose_balance_matches": 4,
+   "deposits_with_payer_token_and_amount_in_the_open": 60700,
+   "deposits_with_receiver_and_memo_encrypted": 60700,
+   "withdrawals_with_receiver_token_and_amount_in_the_open": 61105,
+   "withdrawals_with_a_code_in_place_of_the_payer": 61105,
+   "different_codes": 61105,
+   "first_deposit": "2026-08-24"
+  },
+  "2": {
+   "portal": "0x5ad0000000000000000000000000000000000002",
+   "deposits": 54990,
+   "withdrawals": 50014,
+   "withdrawals_that_failed_and_came_back": 67,
+   "deposits_refused": 1,
+   "own_count_of_the_contract": 55057,
+   "tokens_whose_balance_matches": 5,
+   "deposits_with_payer_token_and_amount_in_the_open": 54990,
+   "deposits_with_receiver_and_memo_encrypted": 54990,
+   "withdrawals_with_receiver_token_and_amount_in_the_open": 50014,
+   "withdrawals_with_a_code_in_place_of_the_payer": 50014,
+   "different_codes": 50014,
+   "first_deposit": "2026-08-26",
+   "named_in_tempos_docs": true,
+   "examples": {
+    "deposit": "0x5daf14c7e38bf3f9ac5f1ccac180f15612d937fd512282b266d7219b0be1d136",
+    "withdrawal": "0x900c4d096a3447a4a8c30926db5ffd3ee670b3e3e0da914430e8036c635ac149"
+   },
+   "records_the_second_server_confirmed": 78
+  },
+  "3": {
+   "portal": "0x5ad0000000000000000000000000000000000003",
+   "deposits": 3,
+   "withdrawals": 2,
+   "withdrawals_that_failed_and_came_back": 0,
+   "deposits_refused": 1,
+   "own_count_of_the_contract": 3,
+   "tokens_whose_balance_matches": 1,
+   "deposits_with_payer_token_and_amount_in_the_open": 3,
+   "deposits_with_receiver_and_memo_encrypted": 3,
+   "withdrawals_with_receiver_token_and_amount_in_the_open": 2,
+   "withdrawals_with_a_code_in_place_of_the_payer": 2,
+   "different_codes": 2,
+   "first_deposit": "2026-10-08"
+  }
+ },
+ "the_server_of_zone_2_asked_without_a_key": {
+  "server": "https://api.tempo.xyz/rpc/421700002",
+  "answers": {
+   "eth_chainId": "HTTP 403, api_key_forbidden",
+   "eth_blockNumber": "HTTP 403, api_key_forbidden",
+   "eth_getBlockByNumber": "HTTP 403, api_key_forbidden",
+   "eth_getLogs": "HTTP 403, api_key_forbidden"
+  }
+ }
+}

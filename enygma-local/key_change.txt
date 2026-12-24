@@ -1,0 +1,139 @@
+code: github.com/raylsnetwork/Enygma at a2f3930b574609e384463b1510ef6755fcc4de03
+run:  2026-12-23T16:43:37Z, go1.26.11, local Hardhat chain
+=== RUN   TestAuditorKeyChange
+    zz_key_change_test.go:256: 1. Auditor A approves accounts and reads payments
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 1 leaves
+    zz_key_change_test.go:196:    payment 1 (to Bob, before any change): 31 tokens, tx 0xb8b4212089972557885bf7c0b513f7226b394d47718b10c0e39d5004a40c95ff
+    zz_key_change_test.go:261:    old reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:263: 2. Auditor B takes over with a new signing key and A's reading key
+    zz_key_change_test.go:269:    the registry says auditor B approved Bob's account
+    zz_key_change_test.go:271:    Carol registers with A's approval: refused, InvalidAttestation
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 4 leaves
+    zz_key_change_test.go:196:    payment 2 (to Carol, who joined under B): 32 tokens, tx 0x229cec2a1a147a9cc37e095686e0370d71ffcf79f47cfd77de614ebbc36018a6
+    zz_key_change_test.go:274:    handed-over reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:274:    handed-over reading key, payment 2 (to Carol, who joined under B): reads the amount, 32
+    zz_key_change_test.go:276: 3. Auditor C takes over with a new signing key and a new reading key
+    zz_key_change_test.go:279:    Dave registers with B's approval: refused, InvalidAttestation
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 7 leaves
+    zz_key_change_test.go:196:    payment 3 (to Bob, after both keys changed): 33 tokens, tx 0x494b566fbaa82d52f1b557b232bec47e963b263c3272e67e74bb3372d7dad59b
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 10 leaves
+    zz_key_change_test.go:196:    payment 4 (to Dave, who joined under C): 34 tokens, tx 0x08d91b6218d6e0680e023eb3e58006b8c8ab5881c77faf7f24dcde7698511677
+    zz_key_change_test.go:284: 4. Each reading key tries every payment
+    zz_key_change_test.go:286:    old reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:286:    old reading key, payment 2 (to Carol, who joined under B): reads the amount, 32
+    zz_key_change_test.go:286:    old reading key, payment 3 (to Bob, after both keys changed): reads the amount, 33
+    zz_key_change_test.go:286:    old reading key, payment 4 (to Dave, who joined under C): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 1 (to Bob, before any change): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 2 (to Carol, who joined under B): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 3 (to Bob, after both keys changed): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 4 (to Dave, who joined under C): reads the amount, 34
+    zz_key_change_test.go:288:    the registry says auditor B approved Bob's account
+    zz_key_change_test.go:289:    the registry says auditor B approved Carol's account
+    zz_key_change_test.go:290:    the registry says auditor C approved Dave's account
+    zz_key_change_test.go:304: 5. Can Bob's account move to the new reading key inside the registry?
+    zz_key_change_test.go:306:    Bob registers again from the same address: refused, AlreadyRegistered
+    zz_key_change_test.go:309:    Bob registers the same spend key from a second address: refused, PkSpendTaken
+    zz_key_change_test.go:312:    the owner imports a new copy for Bob: refused, AlreadyRegistered
+    zz_key_change_test.go:318:    C asks Rayls' auditor code to approve Bob's account: refused, C can't open the stored copy
+    zz_key_change_test.go:326:    this test signs by hand with C's key, skipping Rayls' auditor code: the registry takes the signature
+    zz_key_change_test.go:327:    the registry says auditor C approved Bob's account
+    zz_key_change_test.go:328:    new reading key after that approval, payment 1 (to Bob, before any change): can't read it
+    zz_key_change_test.go:328:    new reading key after that approval, payment 3 (to Bob, after both keys changed): can't read it
+    zz_key_change_test.go:334:    Bob's stored copy is byte for byte the same
+    zz_key_change_test.go:347:    every function that writes to the registry: attest, closeImport, importUser, register, setAuditorSigner, setRegistrationFee, withdrawFees
+    zz_key_change_test.go:352: 6. The old auditor passes Bob's view key on, encrypted to the new reading key
+    zz_key_change_test.go:366:    new auditor with Bob's view key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:366:    new auditor with Bob's view key, payment 3 (to Bob, after both keys changed): reads the amount, 33
+--- PASS: TestAuditorKeyChange (7.74s)
+=== RUN   TestAuditorKeyChange
+    zz_key_change_test.go:256: 1. Auditor A approves accounts and reads payments
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 13 leaves
+    zz_key_change_test.go:196:    payment 1 (to Bob, before any change): 31 tokens, tx 0x7fa907bc913e58a3850ace54d59bc59b41f8e5c0b3649da585e66c55d51fc632
+    zz_key_change_test.go:261:    old reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:263: 2. Auditor B takes over with a new signing key and A's reading key
+    zz_key_change_test.go:269:    the registry says auditor B approved Bob's account
+    zz_key_change_test.go:271:    Carol registers with A's approval: refused, InvalidAttestation
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 16 leaves
+    zz_key_change_test.go:196:    payment 2 (to Carol, who joined under B): 32 tokens, tx 0x6577633447bc5ea2012ee6a653c5770fcdb8a05549f8d7747a4561966510f5cd
+    zz_key_change_test.go:274:    handed-over reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:274:    handed-over reading key, payment 2 (to Carol, who joined under B): reads the amount, 32
+    zz_key_change_test.go:276: 3. Auditor C takes over with a new signing key and a new reading key
+    zz_key_change_test.go:279:    Dave registers with B's approval: refused, InvalidAttestation
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 19 leaves
+    zz_key_change_test.go:196:    payment 3 (to Bob, after both keys changed): 33 tokens, tx 0x7bbd34379ea4531d44bfd47c20aaf6f86e209d4bc47aeb73308ee1633dbfb135
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 22 leaves
+    zz_key_change_test.go:196:    payment 4 (to Dave, who joined under C): 34 tokens, tx 0xb3e8e8fa64900f464bd95c2c5d4c5d7f06987f14335cdde90faf71ce2b05f819
+    zz_key_change_test.go:284: 4. Each reading key tries every payment
+    zz_key_change_test.go:286:    old reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:286:    old reading key, payment 2 (to Carol, who joined under B): reads the amount, 32
+    zz_key_change_test.go:286:    old reading key, payment 3 (to Bob, after both keys changed): reads the amount, 33
+    zz_key_change_test.go:286:    old reading key, payment 4 (to Dave, who joined under C): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 1 (to Bob, before any change): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 2 (to Carol, who joined under B): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 3 (to Bob, after both keys changed): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 4 (to Dave, who joined under C): reads the amount, 34
+    zz_key_change_test.go:288:    the registry says auditor B approved Bob's account
+    zz_key_change_test.go:289:    the registry says auditor B approved Carol's account
+    zz_key_change_test.go:290:    the registry says auditor C approved Dave's account
+    zz_key_change_test.go:304: 5. Can Bob's account move to the new reading key inside the registry?
+    zz_key_change_test.go:306:    Bob registers again from the same address: refused, AlreadyRegistered
+    zz_key_change_test.go:309:    Bob registers the same spend key from a second address: refused, PkSpendTaken
+    zz_key_change_test.go:312:    the owner imports a new copy for Bob: refused, AlreadyRegistered
+    zz_key_change_test.go:318:    C asks Rayls' auditor code to approve Bob's account: refused, C can't open the stored copy
+    zz_key_change_test.go:326:    this test signs by hand with C's key, skipping Rayls' auditor code: the registry takes the signature
+    zz_key_change_test.go:327:    the registry says auditor C approved Bob's account
+    zz_key_change_test.go:328:    new reading key after that approval, payment 1 (to Bob, before any change): can't read it
+    zz_key_change_test.go:328:    new reading key after that approval, payment 3 (to Bob, after both keys changed): can't read it
+    zz_key_change_test.go:334:    Bob's stored copy is byte for byte the same
+    zz_key_change_test.go:347:    every function that writes to the registry: attest, closeImport, importUser, register, setAuditorSigner, setRegistrationFee, withdrawFees
+    zz_key_change_test.go:352: 6. The old auditor passes Bob's view key on, encrypted to the new reading key
+    zz_key_change_test.go:366:    new auditor with Bob's view key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:366:    new auditor with Bob's view key, payment 3 (to Bob, after both keys changed): reads the amount, 33
+--- PASS: TestAuditorKeyChange (8.09s)
+=== RUN   TestAuditorKeyChange
+    zz_key_change_test.go:256: 1. Auditor A approves accounts and reads payments
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 25 leaves
+    zz_key_change_test.go:196:    payment 1 (to Bob, before any change): 31 tokens, tx 0xd8efd53a21bab605668a768a2d89101423cc3f048393a161f824d5775df89c3b
+    zz_key_change_test.go:261:    old reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:263: 2. Auditor B takes over with a new signing key and A's reading key
+    zz_key_change_test.go:269:    the registry says auditor B approved Bob's account
+    zz_key_change_test.go:271:    Carol registers with A's approval: refused, InvalidAttestation
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 28 leaves
+    zz_key_change_test.go:196:    payment 2 (to Carol, who joined under B): 32 tokens, tx 0xa720724725e050e31138d4d616760e5e3c8e97c98bbb675a8e5be42bd315a37a
+    zz_key_change_test.go:274:    handed-over reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:274:    handed-over reading key, payment 2 (to Carol, who joined under B): reads the amount, 32
+    zz_key_change_test.go:276: 3. Auditor C takes over with a new signing key and a new reading key
+    zz_key_change_test.go:279:    Dave registers with B's approval: refused, InvalidAttestation
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 31 leaves
+    zz_key_change_test.go:196:    payment 3 (to Bob, after both keys changed): 33 tokens, tx 0xdf4b086408bcdb80734997a161d2099fb79ef3c354e812ad0466196998515175
+    zz_key_change_test.go:167: loadVaultMerkleTree: tree 0 of vault 0xDCDB2EA6361Bf78791ba202cAcf96B849aF73B3F holds 34 leaves
+    zz_key_change_test.go:196:    payment 4 (to Dave, who joined under C): 34 tokens, tx 0x45a71eb0b93f501857b22a06a702a2d40e40d3a6ae3a47da50c4e3639e9f74e1
+    zz_key_change_test.go:284: 4. Each reading key tries every payment
+    zz_key_change_test.go:286:    old reading key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:286:    old reading key, payment 2 (to Carol, who joined under B): reads the amount, 32
+    zz_key_change_test.go:286:    old reading key, payment 3 (to Bob, after both keys changed): reads the amount, 33
+    zz_key_change_test.go:286:    old reading key, payment 4 (to Dave, who joined under C): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 1 (to Bob, before any change): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 2 (to Carol, who joined under B): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 3 (to Bob, after both keys changed): can't read it
+    zz_key_change_test.go:287:    new reading key, payment 4 (to Dave, who joined under C): reads the amount, 34
+    zz_key_change_test.go:288:    the registry says auditor B approved Bob's account
+    zz_key_change_test.go:289:    the registry says auditor B approved Carol's account
+    zz_key_change_test.go:290:    the registry says auditor C approved Dave's account
+    zz_key_change_test.go:304: 5. Can Bob's account move to the new reading key inside the registry?
+    zz_key_change_test.go:306:    Bob registers again from the same address: refused, AlreadyRegistered
+    zz_key_change_test.go:309:    Bob registers the same spend key from a second address: refused, PkSpendTaken
+    zz_key_change_test.go:312:    the owner imports a new copy for Bob: refused, AlreadyRegistered
+    zz_key_change_test.go:318:    C asks Rayls' auditor code to approve Bob's account: refused, C can't open the stored copy
+    zz_key_change_test.go:326:    this test signs by hand with C's key, skipping Rayls' auditor code: the registry takes the signature
+    zz_key_change_test.go:327:    the registry says auditor C approved Bob's account
+    zz_key_change_test.go:328:    new reading key after that approval, payment 1 (to Bob, before any change): can't read it
+    zz_key_change_test.go:328:    new reading key after that approval, payment 3 (to Bob, after both keys changed): can't read it
+    zz_key_change_test.go:334:    Bob's stored copy is byte for byte the same
+    zz_key_change_test.go:347:    every function that writes to the registry: attest, closeImport, importUser, register, setAuditorSigner, setRegistrationFee, withdrawFees
+    zz_key_change_test.go:352: 6. The old auditor passes Bob's view key on, encrypted to the new reading key
+    zz_key_change_test.go:366:    new auditor with Bob's view key, payment 1 (to Bob, before any change): reads the amount, 31
+    zz_key_change_test.go:366:    new auditor with Bob's view key, payment 3 (to Bob, after both keys changed): reads the amount, 33
+--- PASS: TestAuditorKeyChange (8.30s)
+PASS
+ok  	enygma_retail_payments/test	24.168s

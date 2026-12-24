@@ -1,0 +1,123 @@
+{
+ "run_utc": "2026-12-23T18-28Z",
+ "cUSDC": {
+  "owner": "0xb6d69d5f334d8b97b194617b53c6ab62f8681ef3 (contract)",
+  "pauser": "not set",
+  "observers_now": [],
+  "follows_the_USDC_blacklist": true
+ },
+ "fUSDC": {
+  "owner": "0x8e592df9dc0068b2fc9faffd0ec8a84a0db48733 (contract)",
+  "pauser": "0x750a5ac04973cff4e4916d68fef5be232f1d2e8e (plain account)",
+  "events_since": "2026-08-20",
+  "grants_not_revoked": 0,
+  "events": [
+   [
+    "2026-10-18 09:52:30",
+    "Upgraded",
+    "0x4f3202c763981f1483f1907020463f4f8b2d0b47bd71ce0e765f89de2e6fded8"
+   ],
+   [
+    "2026-12-12 18:38:34",
+    "Upgraded",
+    "0xa4e5d8ceabf70220cb7f6c41a564520f2607554b13887aef5d01d74ba5ce7fcb"
+   ],
+   [
+    "2026-12-12 18:38:34",
+    "Paused",
+    "0xa4e5d8ceabf70220cb7f6c41a564520f2607554b13887aef5d01d74ba5ce7fcb"
+   ],
+   [
+    "2026-12-12 18:38:34",
+    "ObserverGranted",
+    "0xa4e5d8ceabf70220cb7f6c41a564520f2607554b13887aef5d01d74ba5ce7fcb"
+   ],
+   [
+    "2026-12-12 19:18:58",
+    "AccountBlocked",
+    "0x24079ceae091764ece1ef1d1ba949658ed5eadc70d635ccd6599c59229c24489"
+   ],
+   [
+    "2026-12-12 19:18:58",
+    "AccountBlocked",
+    "0x24079ceae091764ece1ef1d1ba949658ed5eadc70d635ccd6599c59229c24489"
+   ],
+   [
+    "2026-12-12 19:18:58",
+    "AccountBlocked",
+    "0x24079ceae091764ece1ef1d1ba949658ed5eadc70d635ccd6599c59229c24489"
+   ],
+   [
+    "2026-12-12 19:18:58",
+    "AccountBlocked",
+    "0x24079ceae091764ece1ef1d1ba949658ed5eadc70d635ccd6599c59229c24489"
+   ],
+   [
+    "2026-12-12 20:55:53",
+    "Unpaused",
+    "0xa66b890e9d9a405d8d0c7c3f512b0fd3f13ee89f4af27416b11d209506926b49"
+   ],
+   [
+    "2026-12-15 12:19:58",
+    "ObserverRevoked",
+    "0x5e79cd565119bca8edd1f278cff54f05b7e66513b1572363b15568198bfe68c9"
+   ]
+  ]
+ },
+ "eUSDC": {
+  "owner": "0xb1c29c107b385f3b9a7c44614fe504f5bc5fd0fb (contract)",
+  "auditor": "0xe90bd47d0a00a1444c275266724b9db911ce7717 (plain account)",
+  "auditor_set_on": [
+   "2025-06-25"
+  ],
+  "token": {
+   "functions": 39,
+   "could_read_or_stop": [
+    "auditor",
+    "auditorPublicKey",
+    "blacklistedTokens",
+    "isAuditorKeySet",
+    "setAuditorPublicKey",
+    "setTokenBlacklist"
+   ]
+  }
+ },
+ "p.USDC.e": {
+  "plain_amount_transfers_allowed": true,
+  "token": {
+   "functions": 45,
+   "could_read_or_stop": []
+  },
+  "bridge": {
+   "functions": 60,
+   "could_read_or_stop": [
+    "addToBlacklist",
+    "blacklisted",
+    "pause",
+    "paused",
+    "removeFromBlacklist",
+    "unpause"
+   ]
+  }
+ },
+ "Enygma Public": {
+  "status": "testnet pilot",
+  "accounts_with_the_reading_key": 4,
+  "on_the_auditor_list_without_it": 3,
+  "registry_owner": "0xbf099175a241194c38e977735d59ccb22596d775 (contract)",
+  "pools": {
+   "usdr_vault": {
+    "functions": 65,
+    "could_read_or_stop": []
+   },
+   "rls_vault": {
+    "functions": 65,
+    "could_read_or_stop": []
+   },
+   "shared_vault": {
+    "functions": 78,
+    "could_read_or_stop": []
+   }
+  }
+ }
+}

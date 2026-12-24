@@ -1,0 +1,59 @@
+{
+ "compared_utc": "2026-12-23T17-00Z",
+ "what": "The records that full_history.py works with, read from two servers up to the same block and compared one by one (block, transaction, addresses and data).",
+ "results": {
+  "cUSDC": {
+   "last_block": 26694228,
+   "servers": [
+    "eth-mainnet.g.alchemy.com",
+    "rpc.mevblocker.io"
+   ],
+   "records": [
+    29642,
+    29642
+   ],
+   "only_on_the_first": 0,
+   "only_on_the_second": 0
+  },
+  "fUSDC": {
+   "last_block": 536025974,
+   "servers": [
+    "arb-mainnet.g.alchemy.com",
+    "arb1.arbitrum.io"
+   ],
+   "records": [
+    3604,
+    3604
+   ],
+   "only_on_the_first": 0,
+   "only_on_the_second": 0,
+   "not_compared": "1,545 public USDC payments into and out of the contract, which the second server did not finish. The balance check in full_history.py covers those."
+  },
+  "eUSDC": {
+   "last_block": 103903108,
+   "servers": [
+    "avax-mainnet.g.alchemy.com",
+    "api.routescan.io"
+   ],
+   "records": [
+    184,
+    184
+   ],
+   "only_on_the_first": 0,
+   "only_on_the_second": 0
+  },
+  "p.USDC.e": {
+   "last_block": 11071571,
+   "servers": [
+    "mainnet.cotiscan.io",
+    "mainnet.coti.io"
+   ],
+   "records": [
+    217,
+    217
+   ],
+   "only_on_the_first": 0,
+   "only_on_the_second": 0
+  }
+ }
+}

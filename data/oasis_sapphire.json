@@ -1,0 +1,67 @@
+{
+ "explorer": {
+  "amount": "0",
+  "body": {
+   "address": "LkxoU1e4biJwmvlpxqDjLIpD90Q=",
+   "data": "omRib2R5pGJwa1gggBmWAA5wyqGqBc8Ud7DjpUQyCLvWk9Oy2+wHXMnAPDxkZGF0YVkBXU0nzQFL6+RlaSoLMZMukMVpywiCgA3DHdq6oKZ5Ye/AtxeGXIpOSBzIhFHaMuIbIrqOGSkn/c5+MSLC2vqvnKfB616JaONsncBF1nFR1deCPJjH3Vlfbw3Ia/Kxd8Ny+hsShXyFZVZqtZ1QqUMuxtZtvGfJU+QW7smUY6SWN3GVqBwhavk1v3hDLIc4jxXqq1MY1uSsnlG0Hh4AA3CgfAMJRSgtFi3887A0p6JkmzNETuMU9mgS7qyZ3xoXeqvUBdjHfsNVasGg9HcNAeW93zGssUXtAD05XsIuNeaKVDQcazrVku5EdE1CpWMH5O/GjLx7GP/2330kc97mU9qPGF/zOA2aoh4zS8zyb5r/VU5oSsR984QornmnfMzw3ZANTjvxtS/NAvbODPi0vv3oU12970vtPJ5AcXTyWZ4Iu5o1pVae/DQYsSzf0k+PH8XAGdARjPw8QA5ZX+yHHAplZXBvY2gZ2J9lbm9uY2VPw5oec53tKRTe+XxXzLiTZmZvcm1hdAE=",
+   "value": ""
+  },
+  "charged_fee": "20142480000000000",
+  "encryption_envelope": {
+   "data": "TSfNAUvr5GVpKgsxky6QxWnLCIKADcMd2rqgpnlh78C3F4Zcik5IHMiEUdoy4hsiuo4ZKSf9zn4xIsLa+q+cp8HrXolo42ydwEXWcVHV14I8mMfdWV9vDchr8rF3w3L6GxKFfIVlVmq1nVCpQy7G1m28Z8lT5BbuyZRjpJY3cZWoHCFq+TW/eEMshziPFeqrUxjW5KyeUbQeHgADcKB8AwlFKC0WLfzzsDSnomSbM0RO4xT2aBLurJnfGhd6q9QF2Md+w1VqwaD0dw0B5b3fMayxRe0APTlewi415opUNBxrOtWS7kR0TUKlYwfk78aMvHsY//bffSRz3uZT2o8YX/M4DZqiHjNLzPJvmv9VTmhKxH3zhCiuead8zPDdkA1OO/G1L80C9s4M+LS+/ehTXb3vS+08nkBxdPJZngi7mjWlVp78NBixLN/ST48fxcAZ0BGM/DxADllf7IccCg==",
+   "data_nonce": "w5oec53tKRTe+XxXzLiT",
+   "format": "encrypted/x25519-deoxysii",
+   "public_key": "gBmWAA5wyqGqBc8Ud7DjpUQyCLvWk9Oy2+wHXMnAPDw=",
+   "result": "jVsH64Xc3yfPYh4XnbSUi3pikpu7",
+   "result_nonce": "AAAAAAEGgGEAAAAAAAAA"
+  },
+  "eth_hash": "2b15c7e15435760e24b7eebec13b5041c121a97fe682a29a66239cfcab256652",
+  "fee": "34146000000000000",
+  "fee_symbol": "ROSE",
+  "gas_limit": 284550,
+  "gas_used": 167854,
+  "hash": "b5992d6b08b88660e66b95d60fc5f0e200905702d0f6c33500a2782f1e5da5a8",
+  "index": 0,
+  "is_likely_native_token_transfer": false,
+  "method": "evm.Call",
+  "nonce_0": 7506,
+  "raw_result": "oWJva1g2oWJva6JkZGF0YVWNWwfrhdzfJ89iHhedtJSLemKSm7tlbm9uY2VPAAAAAAEGgGEAAAAAAAAA",
+  "round": 17203298,
+  "sender_0": "oasis1qrqd2za7wlw5zc9jlgjdh6cx2yhtypds656y305n",
+  "sender_0_eth": "0xAFb98253ceAA31F5de44D4D3c39c4c15900e36a4",
+  "signers": [
+   {
+    "address": "oasis1qrqd2za7wlw5zc9jlgjdh6cx2yhtypds656y305n",
+    "address_eth": "0xAFb98253ceAA31F5de44D4D3c39c4c15900e36a4",
+    "nonce": 7506
+   }
+  ],
+  "size": 579,
+  "success": true,
+  "timestamp": "2026-12-22T17:31:54Z",
+  "to": "oasis1qz47m97nthrpuc4w20l9x7wj4m2hz69hxy8k47m4",
+  "to_eth": "0x2e4C685357B86e22709af969C6a0E32C8a43f744"
+ },
+ "primary": "https://sapphire.oasis.io",
+ "transaction": {
+  "blockHash": "0xac1a796d74ed4af9dde7727f3e276107e86e21b4464c703c962092b6a372bda7",
+  "blockNumber": "0x1068062",
+  "from": "0xafb98253ceaa31f5de44d4d3c39c4c15900e36a4",
+  "gas": "0x45786",
+  "gasPrice": "0x1bf08eb000",
+  "maxFeePerGas": "0x1bf08eb000",
+  "maxPriorityFeePerGas": "0x1bf08eb000",
+  "hash": "0x2b15c7e15435760e24b7eebec13b5041c121a97fe682a29a66239cfcab256652",
+  "input": "0xa264626f6479a462706b5820801996000e70caa1aa05cf1477b0e3a5443208bbd693d3b2dbec075cc9c03c3c646461746159015d4d27cd014bebe465692a0b31932e90c569cb0882800dc31ddabaa0a67961efc0b717865c8a4e481cc88451da32e21b22ba8e192927fdce7e3122c2dafaaf9ca7c1eb5e8968e36c9dc045d67151d5d7823c98c7dd595f6f0dc86bf2b177c372fa1b12857c8565566ab59d50a9432ec6d66dbc67c953e416eec99463a496377195a81c216af935bf78432c87388f15eaab5318d6e4ac9e51b41e1e000370a07c030945282d162dfcf3b034a7a2649b33444ee314f66812eeac99df1a177aabd405d8c77ec3556ac1a0f4770d01e5bddf31acb145ed003d395ec22e35e68a54341c6b3ad592ee44744d42a56307e4efc68cbc7b18fff6df7d2473dee653da8f185ff3380d9aa21e334bccf26f9aff554e684ac47df38428ae79a77cccf0dd900d4e3bf1b52fcd02f6ce0cf8b4befde8535dbdef4bed3c9e407174f2599e08bb9a35a5569efc3418b12cdfd24f8f1fc5c019d0118cfc3c400e595fec871c0a6565706f636819d89f656e6f6e63654fc39a1e739ded2914def97c57ccb89366666f726d617401",
+  "nonce": "0x1d52",
+  "to": "0x2e4c685357b86e22709af969c6a0e32c8a43f744",
+  "transactionIndex": "0x0",
+  "value": "0x0",
+  "type": "0x0",
+  "accessList": null,
+  "chainId": "0x5afe",
+  "v": "0xb61f",
+  "r": "0x6cfcee07c747db6d8e325263c9383c32cf6b567da910fc8b42819f6ecc2d45f3",
+  "s": "0x359ca98e8906329c5c3a996ba3cf8ff9e3332bef88c22294ac214c115e11cd0b"
+ }
+}

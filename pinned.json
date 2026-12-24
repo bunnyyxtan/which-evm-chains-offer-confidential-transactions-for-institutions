@@ -1,0 +1,8 @@
+{
+ "ethereum_zama_cUSDC": "0x6e24a509c1525dfc16c8a598e12d35e200d75cf21533f7da88c58f69d165ec79",
+ "arbitrum_fhenix_fUSDC": "0x7a65c090c6387d21f2ac1f60d37ee1119cb695691886a1b89dfc03b3df44a33a",
+ "coti_pUSDCe": "0xc3568ea0ed5c118b67857943b26359cca9c90fb4da178fd744899b0e129b193d",
+ "avalanche_eERC": "0xe145c0cefbcb899723b6d7f43053d9d5a81c918aa6ed0216ff72e5b03cdb44ee",
+ "rayls_enygma_public": "0xcf7a92a97bfd5d4b3f6e07b299d8b058a194beaf4cd5f4990072caff11afc9d5",
+ "oasis_sapphire": "0x2b15c7e15435760e24b7eebec13b5041c121a97fe682a29a66239cfcab256652"
+}

@@ -1,0 +1,166 @@
+{
+ "run_utc": "2026-12-23T14:19:57+00:00",
+ "token": "0x7bbcb8ed4466bc8c6d35445ecc6bcc08f2dbe7fa",
+ "token type": "Zeto_AnonNullifier",
+ "transactions searched": 6,
+ "seconds for payment 1": 7.1,
+ "should be hidden, found on the shared ledger": {
+  "payment 1 amount": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "payment 1 change": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "payment 2 amount": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "issued amount": {
+   "hex, 32 bytes": [],
+   "hex, short": [],
+   "digits as text": []
+  },
+  "banka Ethereum address": {
+   "hex": []
+  },
+  "bankb Ethereum address": {
+   "hex": []
+  },
+  "banka Zeto key": {
+   "hex": []
+  },
+  "bankb Zeto key": {
+   "hex": []
+  }
+ },
+ "should be public, found on the shared ledger": {
+  "control amount": {
+   "hex, 32 bytes": [
+    "0xbea960b1feba5678acd0a99224657265b5d6e0a8dcd1aa288bc77f26f098e98a"
+   ],
+   "hex, short": [
+    "0xbea960b1feba5678acd0a99224657265b5d6e0a8dcd1aa288bc77f26f098e98a"
+   ],
+   "digits as text": []
+  },
+  "control address": {
+   "hex": [
+    "0xbea960b1feba5678acd0a99224657265b5d6e0a8dcd1aa288bc77f26f098e98a"
+   ]
+  },
+  "token": {
+   "hex": [
+    "0xe2941ffd2f77fc6646cd72b4ddc55ff32e9bf477deae3a1d86811436d92fb5ef",
+    "0x3b7f56ca95c1cb7843243c09f68e8c9aa6f9862bed7a9d918ce6438a3de9111d",
+    "0xf4a2ba7fc00641147b6ef67dedaf24f4cae4cee6ede7c0690b9580e3136f30e2",
+    "0x43b8093a214d683170326d0fc081bfaef8db4f4a7dba9acac47610bacdc9fc74",
+    "0x4e7558244830a7a77cbc41d5a49acdfd0c214f1fc8f33461e518a67a99d10e66"
+   ]
+  }
+ },
+ "coins each node could read after payment 1": {
+  "node 1": [
+   {
+    "owner": "banka",
+    "amount": 9000017300000000771
+   }
+  ],
+  "node 2": [
+   {
+    "owner": "bankb",
+    "amount": 4242171700000000123
+   },
+   {
+    "owner": "banka",
+    "amount": 4757845600000000648
+   },
+   {
+    "owner": "banka",
+    "amount": 9000017300000000771
+   }
+  ],
+  "node 3": [
+   {
+    "owner": "bankb",
+    "amount": 4242171700000000123
+   }
+  ]
+ },
+ "payment 2 with the issuer's node off": {
+  "went through": true,
+  "answer in time": true,
+  "issuer still off": true
+ },
+ "contract": {
+  "functions": [
+   "UPGRADE_INTERFACE_VERSION",
+   "__ZetoFungible_init",
+   "_deposit",
+   "_withdrawWithNullifiers",
+   "checkAndPadCommitments",
+   "decimals",
+   "delegateLock",
+   "deposit",
+   "getRoot",
+   "getRootForLocked",
+   "initialize",
+   "lock",
+   "locked",
+   "mint",
+   "name",
+   "owner",
+   "proxiableUUID",
+   "renounceOwnership",
+   "setERC20",
+   "symbol",
+   "transfer",
+   "transferLocked",
+   "transferOwnership",
+   "unlock",
+   "upgradeToAndCall",
+   "verifyProof",
+   "verifyProofLocked",
+   "withdraw"
+  ],
+  "owner": "issuer",
+  "token is a fixed copy (EIP-1167) of": "0x22d19a9ea0f0b7316fa35e406fcabef0ab2ed296",
+  "that contract can be replaced (EIP-1967)": false,
+  "simulation, the owner swaps the token's code": "refused: Execution reverted 0xe07c8dba"
+ },
+ "accounts that signed the payments": {
+  "bank A, payment 1": {
+   "account": "0x1cc47a3c9b6ce8cdef45f9b0f22c3f7d6fd8501e",
+   "key name on the sender's own node": "domains.0x7bbcb8ed4466bc8c6d35445ecc6bcc08f2dbe7fa.submit.9f786f06-5b4e-4a12-9234-d0827f68b591"
+  },
+  "bank A, payment 2": {
+   "account": "0x1cc47a3c9b6ce8cdef45f9b0f22c3f7d6fd8501e",
+   "key name on the sender's own node": "domains.0x7bbcb8ed4466bc8c6d35445ecc6bcc08f2dbe7fa.submit.9f786f06-5b4e-4a12-9234-d0827f68b591"
+  },
+  "bank B, payment 3": {
+   "account": "0xef70708cd7feefb9ea477f3292bdee1c103075b3",
+   "key name on the sender's own node": "domains.0x7bbcb8ed4466bc8c6d35445ecc6bcc08f2dbe7fa.submit.c080d7f9-9f5d-48dd-a2ec-b195daa58140"
+  }
+ },
+ "wallets": {
+  "addresses": {
+   "issuer": "0x8c735b600b9d79aa4a320dcbd4e89c9ad7ca8d60",
+   "banka": "0xd27d9c0fe0134b96ff8547ec8d7afb7927b37b8e",
+   "bankb": "0x9bc9d0c5bd99b8ec5e33777eb34b8299032e5b8d"
+  },
+  "keys": {
+   "issuer": "0xea0ea2f24e5befb8fbba39a32064e996abb4b2cb8894571b633438f958a2510a",
+   "banka": "0xbb284eaee196de0ebf4ef06be54a163e144da09ee5fd39b45c5d379b51827806",
+   "bankb": "0x0625f8a0fe704e213f91215a5ac9c600dc6d83ecf2eaac0472b49e81c4acaf84"
+  }
+ },
+ "amounts": {
+  "issued": 9000017300000000771,
+  "payment 1": 4242171700000000123,
+  "payment 2": 1313717900000000457
+ }
+}
