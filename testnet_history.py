@@ -14,8 +14,8 @@ A private payment here is a transaction in which every call is a private transfe
 actions, such as minting a test item, are left out, also when they pay their fee privately.
 Prints and saves totals, and the hashes of the payments it read. It names no account and lists no guess.
 
-Usage: python testnet_history.py data                 everything up to now, about 6 minutes
-       python testnet_history.py data <saved .json>   the same blocks as that run
+Usage: python testnet_history.py mine                 everything up to now, about 6 minutes
+       python testnet_history.py mine <saved .json>   the same blocks as that run
 """
 import bisect, concurrent.futures as cf, json, random, sys, time
 from collections import Counter, defaultdict

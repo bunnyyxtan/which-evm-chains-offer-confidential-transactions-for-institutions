@@ -3,7 +3,7 @@
 eth_simulateV1 runs a list of calls on top of the newest block inside the server and throws the result away.
 That lets this script act as the token's owner or as Circle's USDC blacklister without holding any key.
 Each network is asked on two public servers. Every blocked call has the same call before the block as its control.
-Usage: python who_can_stop.py data
+Usage: python who_can_stop.py mine
 """
 import concurrent.futures, datetime, json, sys, time
 import stranger_view as sv

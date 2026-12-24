@@ -9,7 +9,7 @@ newest block inside the server and throws the result away, so the script can act
 - Enygma Public (testnet): an auditor is added to the live registry, then everyone who might replace the reading key tries to.
 Each mainnet token is asked on a public server, and on your own as well if ETHEREUM_RPC, ARBITRUM_RPC and AVALANCHE_RPC are set (I used
 Alchemy). Only the name of a server is saved or shown, because the full address can hold a key.
-Usage: python new_reader.py data
+Usage: python new_reader.py mine
 """
 import concurrent.futures, json, os, re, sys, time
 import stranger_view as sv

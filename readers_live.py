@@ -1,5 +1,5 @@
 """Who can read each live token today, and who decides? Read from the contracts, no key, nothing sent.
-Usage: python readers_live.py data
+Usage: python readers_live.py mine
 """
 import concurrent.futures, json, re, sys, time
 import stranger_view as sv

@@ -8,7 +8,7 @@ It saves totals and one example of each kind. It names no account and matches no
 Checks: the deposit numbers must run from 1 to the contract's own count without a gap. For every token, the deposits minus the
 withdrawals must equal what the contract holds. For the zone Tempo's docs name, a second server run by another company must give the
 same count, the same two examples and the same records in 200 windows of 100 blocks, spread over the whole period.
-Usage: python tempo_zone.py data [block]     the newest block, or an older one to repeat a result. The file is named after its time.
+Usage: python tempo_zone.py mine [block]     the newest block, or an older one to repeat a result. The file is named after its time.
 """
 import collections, json, pathlib, sys, time, urllib.error, urllib.request
 import full_history as fh

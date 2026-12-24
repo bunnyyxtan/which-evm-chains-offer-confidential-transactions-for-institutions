@@ -3,7 +3,7 @@
 COTI's private USDC takes an encrypted amount or a plain one. For every private transfer that full_history.py counted, this script looks at the function
 the token was called with. When another contract paid, the explorer's trace holds that call.
 It says how the amount was handed to the token. It does not show that an encrypted amount can't be worked out some other way.
-Usage: python coti_amounts.py data          (run full_history.py first)
+Usage: python coti_amounts.py mine          (run full_history.py first)
 """
 import collections, concurrent.futures, json, pathlib, sys, time
 import full_history as fh

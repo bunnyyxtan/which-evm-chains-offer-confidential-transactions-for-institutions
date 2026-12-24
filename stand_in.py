@@ -2,7 +2,7 @@
 
 Both wallets of the pinned payment (see stranger_view.py) are read one block before it and at its block, on two servers.
 
-Run: python stand_in.py data
+Run: python stand_in.py mine
 """
 import glob, json, sys, time
 

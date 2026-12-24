@@ -16,8 +16,8 @@ behind it, and the withdrawals shown must equal the USDC paid out. The method mu
 ones and a tenth of the real public ones.
 Prints and saves totals only. It names no account, no pair and no payment.
 
-Usage: python full_history.py data                 everything up to now, about a minute on Alchemy
-       python full_history.py data <saved .json>   the same blocks as that run, to compare the two
+Usage: python full_history.py mine                 everything up to now, about a minute on Alchemy
+       python full_history.py mine <saved .json>   the same blocks as that run, to compare the two
 It takes thousands of searches, more than the free servers I tried would do. So first set ETHEREUM_RPC, ARBITRUM_RPC and AVALANCHE_RPC to
 servers of your own (I used Alchemy), and if yours allows fewer blocks per search, ETHEREUM_SPAN and so on. COTI's own node needs nothing.
 Only the name of a server is saved, because the full address can hold a key.

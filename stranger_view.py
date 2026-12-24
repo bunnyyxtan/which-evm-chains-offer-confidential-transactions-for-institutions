@@ -7,8 +7,9 @@ saves the raw JSON plus the fields a stranger can see.
 
 The script picks direct wallet-to-wallet sends on purpose; other transactions can expose more or less.
 
-Usage: python stranger_view.py data            (newest payments)
-       python stranger_view.py data --replay   (the exact payments in the article)
+Usage: python stranger_view.py mine            (newest payments)
+       python stranger_view.py mine --replay   (the exact payments in the article)
+Use a folder of your own such as mine/. The folder data/ holds the saved results, and a new run would replace the raw files there.
 """
 import concurrent.futures
 import json, os, sys, time, urllib.request
@@ -293,7 +294,7 @@ PINNED = {}
 
 
 def main():
-    out = next((a for a in sys.argv[1:] if not a.startswith("--")), "data")
+    out = next((a for a in sys.argv[1:] if not a.startswith("--")), "mine")
     os.makedirs(out, exist_ok=True)
     if "--replay" in sys.argv:  # re-read exactly the payments in the article
         PINNED.update(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "pinned.json"))))
