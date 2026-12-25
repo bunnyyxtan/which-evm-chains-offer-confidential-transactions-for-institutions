@@ -6,6 +6,8 @@ Hiding the amount does not hide who paid whom. I read one confidential payment o
 
 Someone else can often stop the money too. In simulations and local demos on five tokens, somebody other than the payer could stop a payment on four of them. Local demos of Prividium's permission gate and of a Tempo zone gave the same answer.
 
+**Read the article:** [Which EVM chains offer confidential transactions for institutions?](https://medium.com/@bunnyyxtan/which-evm-chains-offer-confidential-transactions-for-institutions-3b077a34b85e) (Medium, 25 December 2026).
+
 This repository holds the tests behind that answer, with the scripts and the raw output. The public chains were read up to 23 December 2026, and the local demos ran on 23 and 24 December. The five payments are from 18 October to 22 December 2026, and the histories start on the day each token or pool was created. Nothing here needs a wallet, and no script sends a transaction to a public chain. Only `full_history.py` needs a server of your own. The Rayls bank network, the Paladin network, Prividium's permission gate, the Tempo zone and the tests on Rayls' public Enygma code ran on a single local system.
 
 ## The nine options
